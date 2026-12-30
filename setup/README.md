@@ -1,14 +1,14 @@
 [← 返回项目首页](../README.md)
 
-# 在 WorkBuddy 里连接 One-Shot
+# 用 One Shot MCP's Pass 在 WorkBuddy 中安装 One Shot
 
-**Windows 图文教程 · v0.2.3**　跟着下面三步操作。连接助手内也有「仍然不懂？查看图示」，可放大翻页。示例使用 Windows 11 x64、.NET Framework 4.8 和 WorkBuddy 5.14.2。
+**Windows 图文教程 · v0.2.4**　跟着下面三步操作。连接助手内也有「仍然不懂？查看图示」，可放大翻页。示例使用 Windows 11 x64、.NET Framework 4.8 和 WorkBuddy 5.14.2。
 
-首次使用准备好 `oneshot-setup-windows.exe` 即可。它包含技能包，无需额外安装 Python，也不需要管理员权限。程序尚未签名，请先核对来源和校验值。若系统拦截，改用[手动方式](../oneshot/references/workbuddy.md)，不要关闭安全防护。
+**One Shot MCP's Pass** 是 Windows 连接助手。首次使用准备好 `One-Shot-MCPs-Pass.exe` 即可。它包含技能包，无需额外安装 Python，也不需要管理员权限。程序尚未签名，请先核对来源和校验值。若系统拦截，改用[手动方式](../oneshot/references/workbuddy.md)，不要关闭安全防护。
 
 ## 1　安装技能
 
-打开并登录 WorkBuddy，再双击助手。**只用一套 WorkBuddy** 时，核对助手选中的「日常使用」位置。已安装本版技能的用户可直接点「已安装，检查并继续」。
+打开并登录 WorkBuddy，再双击助手。**只用一套 WorkBuddy** 时，核对助手选中的「日常使用」位置。已安装 One Shot（标识为 `oneshot`，含 v0.2.1 至 v0.2.3 原版）的用户可直接点「已安装，检查并继续」。
 
 <details>
 <summary><strong>同时使用多个 WorkBuddy？展开核对要设置的窗口</strong></summary>

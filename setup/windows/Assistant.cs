@@ -6,8 +6,9 @@ using System.Diagnostics;
 using System.Collections.Generic;
 using System.Reflection;
 
-[assembly: AssemblyTitle("One-Shot 连接助手")]
-[assembly: AssemblyVersion("0.2.3.0")]
+[assembly: AssemblyTitle("One Shot MCP's Pass")]
+[assembly: AssemblyProduct("One Shot MCP's Pass")]
+[assembly: AssemblyVersion("0.2.4.0")]
 namespace OneShot {
 internal sealed partial class Assistant:Form {
     readonly Color ink=Color.FromArgb(23,47,63),accent=Color.FromArgb(0,107,93);
@@ -29,7 +30,7 @@ internal sealed partial class Assistant:Form {
     internal Assistant():this(Package.Profiles()){}
     private Assistant(List<string> profiles){
         dirs=profiles;
-        Text="One-Shot 连接助手  ·  WorkBuddy";
+        Text="One Shot MCP's Pass  ·  WorkBuddy";
         Font=normal; ForeColor=ink; BackColor=Color.White;
         AutoScaleMode=AutoScaleMode.None;
         AutoScroll=true; ClientSize=new Size(690,632);
@@ -37,9 +38,9 @@ internal sealed partial class Assistant:Form {
         StartPosition=FormStartPosition.CenterScreen;
         var head=new Panel{Bounds=new Rectangle(0,0,690,82),BackColor=ink};
         Controls.Add(head);
-        head.Controls.Add(new Label{Text="One-Shot   /   连接 WorkBuddy",Font=new Font(normal.FontFamily,17,FontStyle.Bold),
+        head.Controls.Add(new Label{Text="One Shot MCP's Pass",Font=new Font(normal.FontFamily,17,FontStyle.Bold),
             ForeColor=Color.White,Bounds=new Rectangle(29,22,480,43)});
-        head.Controls.Add(new Label{Text="Windows    0.2.3",Font=normal,ForeColor=Color.LightCyan,Bounds=new Rectangle(526,31,155,28)});
+        head.Controls.Add(new Label{Text="Windows    0.2.4",Font=normal,ForeColor=Color.LightCyan,Bounds=new Rectangle(526,31,155,28)});
         for(int i=0;i<3;i++){
             steps[i]=new Label{Bounds=new Rectangle(30+i*210,99,208,39),Font=bold,
                 Text=new[]{"  1   安装技能","  2   连接 One-Shot 账号","  3   检查是否连接成功"}[i],TextAlign=ContentAlignment.MiddleLeft};
@@ -89,7 +90,7 @@ internal sealed partial class Assistant:Form {
         throw new Stop(text);
 #else
         if(secret!=null&&!secret.IsDisposed)secret.Clear();
-        MessageBox.Show(this,text,"One-Shot  ·  需要检查",MessageBoxButtons.OK,MessageBoxIcon.Warning);
+        MessageBox.Show(this,text,"One Shot MCP's Pass  ·  需要检查",MessageBoxButtons.OK,MessageBoxIcon.Warning);
 #endif
     }
     bool Confirm(string text){
@@ -196,7 +197,7 @@ internal sealed partial class Assistant:Form {
     }
     void ShowSavedNotice(){
         using(var notice=new Form{
-            Text="One-Shot 设置已保存",ShowInTaskbar=false,ShowIcon=false,
+            Text="One Shot MCP's Pass  ·  设置已保存",ShowInTaskbar=false,ShowIcon=false,
             FormBorderStyle=FormBorderStyle.FixedDialog,MaximizeBox=false,MinimizeBox=false,
             StartPosition=FormStartPosition.CenterParent,BackColor=Color.White,ForeColor=ink,
             Font=normal,AutoScaleMode=AutoScaleMode.None,ClientSize=new Size(470,215)}){

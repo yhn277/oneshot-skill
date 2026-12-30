@@ -4,7 +4,7 @@ $root=(Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..\..')).Path
 $compiler=Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 $out=(Resolve-Path -LiteralPath $OutputDir).Path
 $zip=Join-Path (Split-Path $root -Parent) 'oneshot-skill.zip'
-$exe=Join-Path $out 'oneshot-setup-windows.exe'
+$exe=Join-Path $out 'One-Shot-MCPs-Pass.exe'
 if(Test-Path -LiteralPath $exe){throw 'Output exists. Keep previous artifacts and choose an empty output directory.'}
 if(!(Test-Path -LiteralPath $compiler)){throw 'Requires .NET Framework 4.8 x64 compiler'}
 if(!(Test-Path -LiteralPath $zip)){

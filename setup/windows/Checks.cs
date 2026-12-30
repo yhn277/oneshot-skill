@@ -28,6 +28,7 @@ internal sealed partial class Assistant {
             form.ShowInTaskbar=false;
             form.Show();
             Func<string,Button> find=label=>form.body.Controls.OfType<Button>().Single(b=>b.Text==label);
+            check(form.Text.StartsWith("One Shot MCP's Pass",StringComparison.Ordinal));
             check(KeysUrl=="https://studio.oneshot.ac.cn/settings/api?tab=keys");
             for(int j=0;j<3;j++)using(var view=new Guide(j)){
                 view.Opacity=0;view.ShowInTaskbar=false;view.Show(form);

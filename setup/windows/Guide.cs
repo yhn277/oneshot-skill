@@ -39,7 +39,7 @@ internal sealed class Guide:Form {
     bool large;
     internal Guide(int chapter){
         pages=Chapters[chapter];
-        Text="One-Shot  ·  "+new[]{"安装技能","连接 One-Shot 账号","检查是否连接成功"}[chapter]+"  ·  操作图示";
+        Text="One Shot MCP's Pass  ·  "+new[]{"安装技能","连接 One-Shot 账号","检查是否连接成功"}[chapter]+"  ·  操作图示";
         StartPosition=FormStartPosition.CenterParent;BackColor=Color.White;ForeColor=ink;
         Font=new Font("Microsoft YaHei UI",10.5f);AutoScaleMode=AutoScaleMode.None;
         MinimumSize=new Size(570,460);ClientSize=new Size(824,540);

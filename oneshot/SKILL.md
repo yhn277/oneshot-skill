@@ -1,15 +1,15 @@
 ---
 name: oneshot
-description: "连接 One-Shot Biodesign Studio（OneShot），引导 WorkBuddy 首次配置 One-Shot MCP 和 API Key、查询平台工具和输入要求、处理明确授权的安全计算、查询指定任务与结果。适用于点名平台、明确平台工具 ID、当前 One-Shot 任务的续接，以及明确要求在线计算蛋白质理化性质等平台用途。排除机器学习 one-shot learning、普通论文写作和一般概念解释。 Use for One-Shot Studio MCP setup, tool discovery and job status."
+description: "One Shot 科研技能，连接 One-Shot Biodesign Studio（OneShot），引导 WorkBuddy 首次配置 One-Shot MCP 和 API Key、查询平台工具和输入要求、处理明确授权的安全计算、查询指定任务与结果。适用于点名平台、明确平台工具 ID、当前 One-Shot 任务的续接，以及明确要求在线计算蛋白质理化性质等平台用途。排除机器学习 one-shot learning、普通论文写作和一般概念解释。 Use for One-Shot Studio MCP setup, tool discovery and job status."
 ---
 
-# One-Shot 科研助手
+# One Shot
 
 先理解需求，再判断是否真的需要联网。用用户的语言回答，说明已核实的事实、尚未完成的步骤和用户下一步只需做什么。禁止把卡片、示例值或用户口述当成当前服务返回。
 
 先按[状态判断表](references/decisions.md)选择允许的下一步。所有路径相对本技能目录。只使用当前客户端实际提供且能核实来源的能力。不能加载技能文件时请用户采用[独立引导词](references/prompt.md)。
 
-**WorkBuddy 首次使用**　已能在线查询时直接复用。未发现工具或用户求助连接时，先读[本机接入指南](references/workbuddy.md)并按[状态排查](references/diagnostics.md)。只给当前一步。先按地址核对已有项，确认缺少后再说明权限和明文风险，等本人同意。Windows 首选由用户打开本地 One-Shot 连接助手，用户只粘贴官网密钥。不要默认展示代码或要求理解 JSON。保存后依次确认信任、启用、认证和真实查询。绝不索取密钥，不代操作授权、程序或个人配置。
+**WorkBuddy 首次使用**　已能在线查询时直接复用。未发现工具或用户求助连接时，先读[本机接入指南](references/workbuddy.md)并按[状态排查](references/diagnostics.md)。只给当前一步。先按地址核对已有项，确认缺少后再说明权限和明文风险，等本人同意。Windows 首选由用户打开本地连接助手 One Shot MCP's Pass，用户只粘贴官网密钥。不要默认展示代码或要求理解 JSON。保存后依次确认信任、启用、认证和真实查询。绝不索取密钥，不代操作授权、程序或个人配置。
 
 ## 先选路径
 
