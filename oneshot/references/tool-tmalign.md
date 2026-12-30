@@ -1,0 +1,16 @@
+# OneShot · TMalign
+
+[OneShot 工具页](https://studio.oneshot.ac.cn/apps/free/tmalign) · `free-tmalign` · 开源工具，登录和调用权限另核。
+
+## 辨认任务
+
+移动结构和参考结构顺序影响报告解释。两个 TM-score 按原归一化对象分别保留，未注明时标为未知。RMSD 与 TM-score 分开说明。
+
+每项第二行按文件角色、参数字段排列。字段仅供核对，当前限制以账号返回的 Schema 和服务端校验为准。
+
+- `35-tmalign-pair`　蛋白单体结构比对
+  - `mobilePdb`（pdb/ent）、`referencePdb`（pdb/ent） ｜ 无参数字段
+
+## 在线核对
+
+核对账号权限时按本页工具 ID 查目录。接入先看[连接指南](connection.md)。仅在符合条件时按[执行与跟踪](execute.md)处理，文件见[输入检查](upload.md)。仅咨询不创建文件或任务。旧任务优先按原编号查询。

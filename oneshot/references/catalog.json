@@ -1,0 +1,1583 @@
+{
+  "snapshot": "2026-12-16",
+  "tools": [
+    {
+      "tool": "free-ablang-mpnn",
+      "name": "AbLang-MPNN",
+      "slug": "ablang-mpnn",
+      "skill": "oneshot-ablang-mpnn",
+      "tier": "free",
+      "topic": "AbLang-MPNN 抗体位置记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/ablang-mpnn",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "32-ablang-mpnn-site-design",
+          "label": "单残基条件序列设计",
+          "schema_hash": "106f2b894b4a1c28e407605acfd369c655412e520942dd82c62212b22fcaa771",
+          "quote_required": false
+        },
+        {
+          "id": "32-ablang-multisite",
+          "label": "多个指定抗体位点联合条件采样",
+          "schema_hash": "3a4e7eddf2f5d547fc83a5b4c778a95f5cfd2392f258f34e02791cd6abf6b5e6",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-abmpnn",
+      "name": "AbMPNN",
+      "slug": "abmpnn",
+      "skill": "oneshot-abmpnn",
+      "tier": "free",
+      "topic": "AbMPNN 抗体骨架记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/abmpnn",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "33-abmpnn-design",
+          "label": "抗体骨架序列设计",
+          "schema_hash": "7e0f5a554af322848bde3e6fb42ee5da191a7f4c631e257ec7bcadce504ba282",
+          "quote_required": false
+        },
+        {
+          "id": "33-abmpnn-score",
+          "label": "序列与骨架相容性评分",
+          "schema_hash": "860b131f2997a9ee6a9d1ab6ddc87d7b4f081f4dd5550549a1b7d97d868c1488",
+          "quote_required": false
+        },
+        {
+          "id": "33-abmpnn-conditional",
+          "label": "抗体序列及骨架条件的残基概率",
+          "schema_hash": "a6cb2a0fd702c1a4e2a8519eb720337ae6c6379836d6431123fca8f05bf5d97f",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-afsample",
+      "name": "AFsample",
+      "slug": "afsample",
+      "skill": "oneshot-afsample",
+      "tier": "free",
+      "topic": "AFsample 构象采样记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/afsample",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "09-afsample-standard",
+          "label": "完整抗体结构Dropout采样",
+          "schema_hash": "91e614c9da7155275ade2d4661e92b15acd91558157754a81c492310c2565ec7",
+          "quote_required": false
+        },
+        {
+          "id": "09-afsample-ensemble",
+          "label": "多随机种子Dropout构象采样",
+          "schema_hash": "c64068bed7ed2b09a8521f5653e48f94c76d48889eba1df82e1b5109d9e86ad9",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-autodock-vina",
+      "name": "Autodock Vina",
+      "slug": "autodock-vina",
+      "skill": "oneshot-autodock-vina",
+      "tier": "free",
+      "topic": "AutoDock Vina 对接记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/autodock-vina",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "20-autodock-vina-dock",
+          "label": "全局分子对接",
+          "schema_hash": "9fad1deb9946d539b2210a4cd7bc5040932c25e7878ea851776008722a470aaf",
+          "quote_required": false
+        },
+        {
+          "id": "20-autodock-vina-score",
+          "label": "给定结合姿态评分",
+          "schema_hash": "2d31991099d9b0939ba4898e5b34736a6e721e6a533b3797603505707a81db38",
+          "quote_required": false
+        },
+        {
+          "id": "20-autodock-vina-local",
+          "label": "给定结合姿态局部优化",
+          "schema_hash": "3a7c2049adba52cad70d29baf1e5a388dd6a52e7eb283148927f6a1cf3fcbdfb",
+          "quote_required": false
+        },
+        {
+          "id": "20-vina-batch",
+          "label": "配体文件批量对接与结果命名",
+          "schema_hash": "f3f341b0f6e5367d337cdf7797c5f50139428f37e7f214eda99d31d70d2f18f6",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-bioemu",
+      "name": "BioEmu",
+      "slug": "bioemu",
+      "skill": "oneshot-bioemu",
+      "tier": "free",
+      "topic": "BioEmu 构象集合与轨迹",
+      "url": "https://studio.oneshot.ac.cn/apps/free/bioemu",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "07-bioemu-multi",
+          "label": "蛋白构象集合采样",
+          "schema_hash": "5deab96f8729b87f2c39651e9235050e155e1f6c493c4683d0465f1bb658d05b",
+          "quote_required": false
+        },
+        {
+          "id": "07-bioemu-physical",
+          "label": "物理势引导的构象采样",
+          "schema_hash": "6dd191033b7e30a4b4979b9235aa6c69d85b78c3fb52154ecb4fbbcc1d047a8a",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-catapro",
+      "name": "CataPro",
+      "slug": "catapro",
+      "skill": "oneshot-catapro",
+      "tier": "free",
+      "topic": "CataPro 联合预测记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/catapro",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "12-catapro-full-enzyme",
+          "label": "完整酶动力学参数联合预测",
+          "schema_hash": "c1cddb9bad479a1ce2a440e5ad4e3d67bbaf729581db46e51883dae8970ca2c2",
+          "quote_required": false
+        },
+        {
+          "id": "12-catapro-batch",
+          "label": "多酶底物对三动力学目标联合推断",
+          "schema_hash": "640515c638236d422271e212095d5f44666e5fca70152618ccd7b991677b2fe8",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-chai",
+      "name": "Chai-1",
+      "slug": "chai",
+      "skill": "oneshot-chai",
+      "tier": "free",
+      "topic": "Chai-1 复合物结构记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/chai",
+      "aliases": [
+        "Chia-1"
+      ],
+      "modes": [
+        {
+          "id": "04-chai-1-fold",
+          "label": "单蛋白结构预测",
+          "schema_hash": "3f27402a65f9ae3b273816898b4c4c2354ae087b6481066edbfc5180cedf788d",
+          "quote_required": false
+        },
+        {
+          "id": "04-chai-1-protein-ligand",
+          "label": "蛋白小分子复合物结构预测",
+          "schema_hash": "818db6c20ac3a33bc644c72c4f678c54b60384b0a60de28e3073d17960970681",
+          "quote_required": false
+        },
+        {
+          "id": "04-chai-default-complex",
+          "label": "蛋白DNA复合物结构预测（默认循环与扩散）",
+          "schema_hash": "00fa14ff094e46f4eb690a2c89bd8394acc8dfc809929d0c2e0dc8b37dcb5d07",
+          "quote_required": false
+        },
+        {
+          "id": "04-chai-heterodimer",
+          "label": "双蛋白复合物结构预测",
+          "schema_hash": "5137f99de0c7f968abb6c6af1d11b856fd1c82de39071fa7162d381a95f0beaf",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-class-seq",
+      "name": "class_seq",
+      "slug": "class-seq",
+      "skill": "oneshot-class-seq",
+      "tier": "free",
+      "topic": "整条序列分类",
+      "url": "https://studio.oneshot.ac.cn/apps/free/class-seq",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "02-class-seq-train",
+          "label": "整条序列分类训练",
+          "schema_hash": "0e8235d9dea2593200597db3c870439f854448ab25485d5483050f67e420e9c4",
+          "quote_required": false
+        },
+        {
+          "id": "02-class_seq-new-input",
+          "label": "整条序列分类推断",
+          "schema_hash": "8dacec27ac7e7ef5a44df05a1bad096dd83fa728ff56c908c533a8286b689882",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-class-site",
+      "name": "class_site",
+      "slug": "class-site",
+      "skill": "oneshot-class-site",
+      "tier": "free",
+      "topic": "逐残基位点分类",
+      "url": "https://studio.oneshot.ac.cn/apps/free/class-site",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "03-class-site-train",
+          "label": "逐残基分类训练",
+          "schema_hash": "7965d2f2c2a6b652f1f2707c5737a65fb168f0148f54b63613061c9311f8d83d",
+          "quote_required": false
+        },
+        {
+          "id": "03-class_site-new-input",
+          "label": "逐残基分类推断",
+          "schema_hash": "3740370675e50d632e936a3d9525d1beb3149da6be6cdaf1c369cea8553bbd77",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-colabdock",
+      "name": "ColabDock",
+      "slug": "colabdock",
+      "skill": "oneshot-colabdock",
+      "tier": "free",
+      "topic": "ColabDock 约束对接记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/colabdock",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "21-colabdock-restraint-dock",
+          "label": "接触约束引导的蛋白对接",
+          "schema_hash": "6767df3ada95bcc75bf8eb2ffa4c75c1408eb7d5ab233fb0c7c0960d411775df",
+          "quote_required": false
+        },
+        {
+          "id": "21-colabdock-1vn",
+          "label": "一对多接触约束蛋白对接",
+          "schema_hash": "582df88d21b765041250be2bc7885382a3d80e423b1112f3953bce3d7dcb5d05",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-dlkcat",
+      "name": "DLKcat",
+      "slug": "dlkcat",
+      "skill": "oneshot-dlkcat",
+      "tier": "free",
+      "topic": "DLKcat 周转数记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/dlkcat",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "10-dlkcat-kcat",
+          "label": "酶催化常数预测",
+          "schema_hash": "1fa06c5d8866ffd8d661616b3de8309193686a4c763a109b3115779bd71a4460",
+          "quote_required": false
+        },
+        {
+          "id": "10-dlkcat-batch",
+          "label": "多酶底物对kcat批量预测",
+          "schema_hash": "3a638cf31eca7f7c42ddc317be2713298dc64433affa4b9c03f967663962e7e1",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-esmc-regression",
+      "name": "ESMC regression",
+      "slug": "esmc-regression",
+      "skill": "oneshot-esmc-regression",
+      "tier": "free",
+      "topic": "ESMC 监督回归",
+      "url": "https://studio.oneshot.ac.cn/apps/free/esmc-regression",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "01-esmc-regression-train",
+          "label": "监督回归训练",
+          "schema_hash": "4914ffca6d2cf230f8dbcec59b7e65af9aeece4c4d5935a6ac20f0d439525753",
+          "quote_required": false
+        },
+        {
+          "id": "01-regression-new-input",
+          "label": "监督回归推断",
+          "schema_hash": "da0bd8f565dd7c92db6f67004d72426eeff603ba25a28a033a9d0d4591811c98",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-esmc-sae",
+      "name": "ESMC SAE",
+      "slug": "esmc-sae",
+      "skill": "oneshot-esmc-sae",
+      "tier": "free",
+      "topic": "ESMC SAE 稀疏特征记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/esmc-sae",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "18-esmc-sae-sae-features",
+          "label": "逐残基稀疏特征提取",
+          "schema_hash": "60089af4f5003b9d46dcf9ab5617cf617d2330e441d53a5889dc8a51c4a79cac",
+          "quote_required": false
+        },
+        {
+          "id": "18-esmc-sae-batch",
+          "label": "批量逐残基稀疏特征提取",
+          "schema_hash": "a3c3309ec800196913780563d93341018d4c48abf4fd4ff446b6f033186aee3f",
+          "quote_required": false
+        },
+        {
+          "id": "18-esmc-sae-feature-summary",
+          "label": "稀疏特征激活位置与强度汇总",
+          "schema_hash": "e15442e896bd266ac8c06edd21988a4ebf72148d068cf9bd98d84147ec80629a",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-esmdiff",
+      "name": "ESMDiff",
+      "slug": "esmdiff",
+      "skill": "oneshot-esmdiff",
+      "tier": "free",
+      "topic": "ESMDiff 构象与补全记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/esmdiff",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "08-esmdiff-ensemble",
+          "label": "全链构象采样",
+          "schema_hash": "032d445e130ff50d4d5dfa3fff6835bae243b72897113493f5e31fd4d0189e39",
+          "quote_required": false
+        },
+        {
+          "id": "08-esmdiff-inpaint",
+          "label": "局部残基结构补全",
+          "schema_hash": "42134e7d4693c6948eb857bc707e2468029f966ac1ff81137f78309dca68f5c4",
+          "quote_required": false
+        },
+        {
+          "id": "08-esmdiff-full-length",
+          "label": "完整蛋白骨架构象采样",
+          "schema_hash": "1713b111d8f1b2c4d37452b85560e4ccbba5a6c83c6a199c7086a4bae4fac4c4",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-esmfold2",
+      "name": "ESMfold2",
+      "slug": "esmfold2",
+      "skill": "oneshot-esmfold2",
+      "tier": "free",
+      "topic": "ESMFold2 单条与批量结构记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/esmfold2",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "05-esmfold2-fold",
+          "label": "单蛋白结构预测",
+          "schema_hash": "8371a7cc9eb53a01decb023b69967b3fb4c720aa9725145b92ded4b223ec7fac",
+          "quote_required": false
+        },
+        {
+          "id": "05-esmfold2-full-batch",
+          "label": "完整蛋白批量结构预测",
+          "schema_hash": "7f6fe99548e90294fdabecd0745778910ff2186963595ebf958058420590b855",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-foldmason",
+      "name": "FoldMason",
+      "slug": "foldmason",
+      "skill": "oneshot-foldmason",
+      "tier": "free",
+      "topic": "FoldMason 多结构比对",
+      "url": "https://studio.oneshot.ac.cn/apps/free/foldmason",
+      "aliases": [
+        "多结构比对"
+      ],
+      "modes": [
+        {
+          "id": "36-foldmason-msa",
+          "label": "多结构序列比对",
+          "schema_hash": "5287ff1df9f79e9eab12d235acbdb0131b3d5d54b1840a9afe17f32a46f4af2a",
+          "quote_required": false
+        },
+        {
+          "id": "36-foldmason-msa-quality",
+          "label": "结构多序列比对质量评分",
+          "schema_hash": "8d373d55a38f15c4a6a157c58b6b3d2d6d6ff55ad4b3dc73bc5d654961d6a75a",
+          "quote_required": false
+        },
+        {
+          "id": "36-foldmason-refine",
+          "label": "基于结构的多序列比对精修",
+          "schema_hash": "05d85dbe37afeb8552b61c69a27e99086da459ef3cbbeaab12530fff8292aac3",
+          "quote_required": false
+        },
+        {
+          "id": "36-foldmason-report",
+          "label": "结构MSA逐列质量与交互报告",
+          "schema_hash": "1fea23ce24638d4a90dfd8e9cc5215d801e864dfb9c5d2fa40f557fa74960bde",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-gpsite",
+      "name": "GPSite",
+      "slug": "gpsite",
+      "skill": "oneshot-gpsite",
+      "tier": "free",
+      "topic": "GPSite 位点报告",
+      "url": "https://studio.oneshot.ac.cn/apps/free/gpsite",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "17-gpsite-full-length",
+          "label": "完整蛋白多类结合位点预测",
+          "schema_hash": "664d65633798815db3a9ed12a5d9b6f442df559867e524552949274d784690c5",
+          "quote_required": false
+        },
+        {
+          "id": "17-gpsite-batch",
+          "label": "批量多类结合位点预测",
+          "schema_hash": "940cbd1f9558348517d9e92b4ae36d9e5aa2c6cc1f3ac5ad0d35534321ca9df1",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-iggm",
+      "name": "IgGM",
+      "slug": "iggm",
+      "skill": "oneshot-iggm",
+      "tier": "free",
+      "topic": "IgGM 抗体任务档案",
+      "url": "https://studio.oneshot.ac.cn/apps/free/iggm",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "31-iggm-cdr-200",
+          "label": "抗体CDR序列与结构联合设计（默认200步）",
+          "schema_hash": "0dc34923002c197279723b58feaad3cf63dcf99e221127ac33082ffb48065811",
+          "quote_required": false
+        },
+        {
+          "id": "31-iggm-structure",
+          "label": "抗体复合物结构预测",
+          "schema_hash": "595896e450c2c7d066157047ddafdb03a03e6b7a81389e099ef3ee5cc1619bc3",
+          "quote_required": false
+        },
+        {
+          "id": "31-iggm-inverse",
+          "label": "固定结构CDR逆向设计",
+          "schema_hash": "5b597cb78fa38a9b398479b28356dae10bbcd403fe17156164d6cf7065d45007",
+          "quote_required": false
+        },
+        {
+          "id": "31-iggm-framework",
+          "label": "指定框架区残基序列重设计",
+          "schema_hash": "f8a35d16520dc480377a678eccd801f75a82c47eccdb55fca9d4676986a61db5",
+          "quote_required": false
+        },
+        {
+          "id": "31-iggm-maturation",
+          "label": "指定CDR位点的成熟候选生成",
+          "schema_hash": "4fffb0940af9ebb9e1f148f5a94197dc20d77c8f3cf7b38bf0c663d6672527c3",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-interplm",
+      "name": "InterPLM",
+      "slug": "interplm",
+      "skill": "oneshot-interplm",
+      "tier": "free",
+      "topic": "InterPLM 表示与稀疏特征",
+      "url": "https://studio.oneshot.ac.cn/apps/free/interplm",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "16-interplm-sae-features",
+          "label": "逐残基稀疏特征提取",
+          "schema_hash": "aac2e36e40a37e8eedeec2dc1cc24f92ee625de93e0ba2f77518bbd5e50c5dc0",
+          "quote_required": false
+        },
+        {
+          "id": "16-interplm-embedding",
+          "label": "蛋白语言模型残基表示提取",
+          "schema_hash": "5a79eb460104c2fbc9a397d2de5facf8207b742d29f2998ff1c70009a28a9eea",
+          "quote_required": false
+        },
+        {
+          "id": "16-interplm-batch",
+          "label": "批量逐残基稀疏特征提取",
+          "schema_hash": "c955e4cd6d95cc84c70c9e73c83d366e5e4e41f23fab52bc99eab88807fdbe16",
+          "quote_required": false
+        },
+        {
+          "id": "16-interplm-feature-summary",
+          "label": "稀疏特征激活位置与强度汇总",
+          "schema_hash": "0d7808bc9c71a53f628c075fa115bba2047b552a153173734e2fcfa50063f8bd",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-ligandmpnn",
+      "name": "LigandMPNN",
+      "slug": "ligandmpnn",
+      "skill": "oneshot-ligandmpnn",
+      "tier": "free",
+      "topic": "LigandMPNN 配体环境记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/ligandmpnn",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "26-ligandmpnn-design",
+          "label": "配体环境感知序列设计",
+          "schema_hash": "6946f4370eda16f3a5549667dbfaf5e3549523ea8fda611fda9591fd44fca989",
+          "quote_required": false
+        },
+        {
+          "id": "26-ligandmpnn-score",
+          "label": "配体环境下序列评分",
+          "schema_hash": "d561f7d73370f49f00dd10016d7932cd2c1ea3cc98436ccc8a7e3ae527ec150b",
+          "quote_required": false
+        },
+        {
+          "id": "26-ligand-fixed",
+          "label": "保留指定残基的配体环境序列设计",
+          "schema_hash": "b9edfd61bb3ad8e3f40b085e1b7d5aa36679b34ac522cbe647b8a5f87f147484",
+          "quote_required": false
+        },
+        {
+          "id": "26-ligand-sidechains",
+          "label": "配体环境下的序列设计与侧链打包",
+          "schema_hash": "47a1483ac413fd2c3d71e449924d1d4f491b9c8bec6b085ad7fa2d11d8c08321",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-nampnn",
+      "name": "NA-MPNN",
+      "slug": "nampnn",
+      "skill": "oneshot-nampnn",
+      "tier": "free",
+      "topic": "NA-MPNN 蛋白核酸记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/nampnn",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "25-na-mpnn-design",
+          "label": "蛋白核酸复合物序列设计",
+          "schema_hash": "9940f504fabfaf85121574694328578ec735fbb79a002722af2636df2942cb88",
+          "quote_required": false
+        },
+        {
+          "id": "25-na-mpnn-specificity",
+          "label": "蛋白DNA结合特异性预测",
+          "schema_hash": "345732dd02f1a4cb2abd1c4ac176835f6b61226d65b7cc5050343f953f98ca9c",
+          "quote_required": false
+        },
+        {
+          "id": "25-na-design-dna",
+          "label": "固定蛋白环境的DNA序列设计",
+          "schema_hash": "662465ccf5dd632fec6f6c73f5ad7f78b40c8b354ad3e0bd5685e6ac440d7e44",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-netsolp",
+      "name": "NetSolP",
+      "slug": "netsolp",
+      "skill": "oneshot-netsolp",
+      "tier": "free",
+      "topic": "NetSolP 可溶性与可用性",
+      "url": "https://studio.oneshot.ac.cn/apps/free/netsolp",
+      "aliases": [
+        "溶解度",
+        "蛋白可溶性",
+        "溶解性"
+      ],
+      "modes": [
+        {
+          "id": "14-netsolp-solubility-usability",
+          "label": "可溶性和可用性联合预测",
+          "schema_hash": "c77402a02a26efb796b5981d83a937d13d5bc3abef4370e48cf54edf77711a44",
+          "quote_required": false
+        },
+        {
+          "id": "14-netsolp-solubility",
+          "label": "可溶性预测",
+          "schema_hash": "10b1bbc4ad1d0cca851a725a3d4d4c2e866997b0b435fc318bb5376e6cd16c64",
+          "quote_required": false
+        },
+        {
+          "id": "14-netsolp-usability",
+          "label": "可用性预测",
+          "schema_hash": "13a4d4d98c307f4aa574f3ded4b255b8ea8fef83bc90045a25f852df8a600495",
+          "quote_required": false
+        },
+        {
+          "id": "14-netsolp-user-batch",
+          "label": "自定义多行FASTA批量双目标预测",
+          "schema_hash": "6df8c7743b9085e59c2dff68fd4216d61920a0a239c83d43c46086732aea0a41",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-pepmimic",
+      "name": "PepMimic",
+      "slug": "pepmimic",
+      "skill": "oneshot-pepmimic",
+      "tier": "free",
+      "topic": "PepMimic 批次档案",
+      "url": "https://studio.oneshot.ac.cn/apps/free/pepmimic",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "28-pepmimic-mimic",
+          "label": "参考复合物引导的小肽生成",
+          "schema_hash": "5945bf51caf6a9f113eb458a0dfd95d1b2337ed06016e113d393f5a90b4a80ba",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-pepmlm",
+      "name": "PepMLM",
+      "slug": "pepmlm",
+      "skill": "oneshot-pepmlm",
+      "tier": "free",
+      "topic": "PepMLM 小肽记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/pepmlm",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "29-pepmlm-canonical-batch",
+          "label": "多靶标结合肽序列生成",
+          "schema_hash": "c134ba6dbafdbba5538693fa6f9c6a8c7c9b35a3051046ec6113b08a22892d16",
+          "quote_required": false
+        },
+        {
+          "id": "29-pepmlm-design15",
+          "label": "靶标条件下的15残基候选肽生成",
+          "schema_hash": "cd7a4e7206ae8289e8a64943f780a8d6410aff4d7ce1ed54f5f8b73e1537f1fa",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-peppatch",
+      "name": "PEP-Patch",
+      "slug": "peppatch",
+      "skill": "oneshot-peppatch",
+      "tier": "free",
+      "topic": "PEP-Patch 表面斑块记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/peppatch",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "13-pep-patch-hydrophobic",
+          "label": "表面疏水斑块分析",
+          "schema_hash": "d373a733e94856df0bf11974b96ee5f91ae97555d81d54b187679126ba42500a",
+          "quote_required": false
+        },
+        {
+          "id": "13-pep-patch-electrostatic",
+          "label": "表面静电斑块分析",
+          "schema_hash": "f4fe6be3753c0b4706eb4870076dd9598dd22bfeb9d55564040d31e528455824",
+          "quote_required": false
+        },
+        {
+          "id": "13-pep-patch-mesh",
+          "label": "电势表面网格与斑块对应输出",
+          "schema_hash": "c7bf997b0c121f88b445d457a1a7ac6d63931ad879af78b7aee831a46479a909",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-placer",
+      "name": "PLACER",
+      "slug": "placer",
+      "skill": "oneshot-placer",
+      "tier": "free",
+      "topic": "PLACER 局部构象记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/placer",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "19-placer-ligand",
+          "label": "配体局部构象与结合姿态预测",
+          "schema_hash": "1746fc084cf4e6034b9fdff931008ce0b655dddb482bc68ffc930b93af4848bc",
+          "quote_required": false
+        },
+        {
+          "id": "19-placer-apo-sidechains",
+          "label": "无配体蛋白局部侧链构象预测",
+          "schema_hash": "a8c608be42aa8a2664b1ed739be0e5b54a613040ba0bb21dcf7b10d4d394f426",
+          "quote_required": false
+        },
+        {
+          "id": "19-placer-multi",
+          "label": "多配体环境的局部构象预测",
+          "schema_hash": "cbde1a5aa9f8a9906da7a09f5515d43a1c3cd99779f1fee525614d061fa7d864",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-pocketxmol",
+      "name": "PocketXMol",
+      "slug": "pocketxmol",
+      "skill": "oneshot-pocketxmol",
+      "tier": "free",
+      "topic": "PocketXMol 口袋与片段记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/pocketxmol",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "30-pocketxmol-peptide",
+          "label": "口袋条件下的小肽从头生成",
+          "schema_hash": "4bac6897cd022f25765d2f4b99baf4a631841edc6505c2f8701675a2ae68c1ae",
+          "quote_required": false
+        },
+        {
+          "id": "30-pocketxmol-smallmol-dock",
+          "label": "小分子结合姿态生成",
+          "schema_hash": "59450974e65b743a5c5e12247b4752007448a74b7f4b83106b0d1e6bb6e6bd4e",
+          "quote_required": false
+        },
+        {
+          "id": "30-pocketxmol-smallmol-denovo",
+          "label": "蛋白口袋条件小分子从头生成",
+          "schema_hash": "3b0ab6fb1148c9aa61b31863a15156a5a3f6d3a54d70498c95cab8f22de667a3",
+          "quote_required": false
+        },
+        {
+          "id": "30-pocketxmol-fragment-linking",
+          "label": "固定片段连接分子生成",
+          "schema_hash": "0987b3375a5be7b387c458087f808cc88b6d617c86e84e0ed59cca3de7793fd3",
+          "quote_required": false
+        },
+        {
+          "id": "30-pocketxmol-peptide-inverse",
+          "label": "口袋条件下的小肽逆折叠",
+          "schema_hash": "e92bf6d6435f4c2bf8aa414cd895a0b68815f6cfbaee079061a84e5b6c38ac83",
+          "quote_required": false
+        },
+        {
+          "id": "30-pocket-grow",
+          "label": "口袋条件的固定片段分子生长",
+          "schema_hash": "8da5255ca7f19864886b3e8efd4056bc30831b5e075c0b4f1d10272264e137ae",
+          "quote_required": false
+        },
+        {
+          "id": "30-pocket-frag-redesign",
+          "label": "片段局部重设计与连接",
+          "schema_hash": "592693e8e4402684804313e9911c25bc901d2e27963f1d191e56d5257d2b9cf4",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-protein-dpo",
+      "name": "ProteinDPO",
+      "slug": "protein-dpo",
+      "skill": "oneshot-protein-dpo",
+      "tier": "free",
+      "topic": "ProteinDPO 偏好模型记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/protein-dpo",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "24-proteindpo-variant-score",
+          "label": "偏好优化模型突变评分",
+          "schema_hash": "ce339d9267033b9f52e6418cd392fcb966050496e2a44fadf01c3b2d40050325",
+          "quote_required": false
+        },
+        {
+          "id": "24-dpo-full-design",
+          "label": "完整抗体骨架条件序列生成",
+          "schema_hash": "94c22ded509b83b943e3449af70fdd26af019edb31472668f3f4715b2ffe8653",
+          "quote_required": false
+        },
+        {
+          "id": "24-dpo-fixed",
+          "label": "保持指定残基的结构条件序列生成",
+          "schema_hash": "f5514796278e1ecca19232795c2ea5e09de48df02c3db9f1a75c4c6610b02c98",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-protein-properties",
+      "name": "Protein Properties",
+      "slug": "protein-properties",
+      "skill": "oneshot-protein-properties",
+      "tier": "free",
+      "topic": "蛋白质理化性质",
+      "url": "https://studio.oneshot.ac.cn/apps/free/protein-properties",
+      "aliases": [
+        "蛋白属性",
+        "蛋白性质",
+        "理化参数"
+      ],
+      "modes": [
+        {
+          "id": "properties",
+          "label": "多序列理化性质计算",
+          "schema_hash": "d2b35ff4f5370a4f2f0d725b197398baed14999369db47f53c1a5b4e8a0ea84e",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-proteinmpnn",
+      "name": "ProteinMPNN",
+      "slug": "proteinmpnn",
+      "skill": "oneshot-proteinmpnn",
+      "tier": "free",
+      "topic": "ProteinMPNN 骨架与序列记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/proteinmpnn",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "design",
+          "label": "固定骨架多候选序列设计",
+          "schema_hash": "d3a606614f8bb8246765da0c47a01e69a8287913ccb381182ce6a19b6021781a",
+          "quote_required": false
+        },
+        {
+          "id": "score",
+          "label": "序列与骨架相容性评分",
+          "schema_hash": "5d85cdd46a0586b294b5d3a79cfd15ba6ccf5cf79e31a7fc335543d9c77d504f",
+          "quote_required": false
+        },
+        {
+          "id": "unconditional",
+          "label": "骨架条件氨基酸概率",
+          "schema_hash": "51fe23cf5aff757c4104fa7597e3ad80aa9b4fd8950c94aa75b77787d6994278",
+          "quote_required": false
+        },
+        {
+          "id": "conditional",
+          "label": "序列及骨架条件的残基氨基酸分布",
+          "schema_hash": "fdc4f37839a793aee303c73b9e281b2e6fceba502e7009a6deb38e21d3b74464",
+          "quote_required": false
+        },
+        {
+          "id": "fixed",
+          "label": "固定指定残基的局部序列设计",
+          "schema_hash": "19c1b9020743ab558ae5fb5c7e96c9d6cbfd8aaf7449d74d2a52eea1da3461d3",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-protenix",
+      "name": "Protenix",
+      "slug": "protenix",
+      "skill": "oneshot-protenix",
+      "tier": "free",
+      "topic": "Protenix 多实体结构记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/protenix",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "06-protenix-fold",
+          "label": "单蛋白结构预测",
+          "schema_hash": "c5fcd97045bd24fee6f28486b41d8a3774c4140d8900f8758c4a9d50dbae4fc1",
+          "quote_required": false
+        },
+        {
+          "id": "06-protenix-protein-ligand",
+          "label": "蛋白小分子复合物结构预测",
+          "schema_hash": "8a257de791d6bb3a2f88cc32dbee65400cd60b04e0625e3eff442661811dfecb",
+          "quote_required": false
+        },
+        {
+          "id": "06-protenix-protein-dna",
+          "label": "蛋白DNA复合物结构预测",
+          "schema_hash": "92dfe616081064427dfda2f8406d4bc7501975931f8f0e53482acf6934393d76",
+          "quote_required": false
+        },
+        {
+          "id": "06-protenix-protein-rna",
+          "label": "蛋白RNA复合物结构预测",
+          "schema_hash": "c46dd021bde9c057e438f9deb3cbf88454d142ad0c341b159ec4d82f7ed9cd07",
+          "quote_required": false
+        },
+        {
+          "id": "06-protenix-heterodimer",
+          "label": "双蛋白复合物结构预测",
+          "schema_hash": "5e399c2a21c05acf8e0ac242292b6890a02937b00a9b53921b0f35485451ce42",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-saprot",
+      "name": "SaProt",
+      "slug": "saprot",
+      "skill": "oneshot-saprot",
+      "tier": "free",
+      "topic": "SaProt 评分与表示记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/saprot",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "22-saprot-mutation-batch",
+          "label": "批量单点突变效应评分",
+          "schema_hash": "724c15c9ef77cc63f1070df6145e939a71fcd9e5fea0606aae83be744e5292f1",
+          "quote_required": false
+        },
+        {
+          "id": "22-saprot-embedding",
+          "label": "结构感知残基表示提取",
+          "schema_hash": "6997d32a7504850c5d467090a6fc43eb12a7f81cddbb05625d5f8bd936295c8a",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-structural-evolution",
+      "name": "Structural Evolution",
+      "slug": "structural-evolution",
+      "skill": "oneshot-structural-evolution",
+      "tier": "free",
+      "topic": "Structural Evolution 记录",
+      "url": "https://studio.oneshot.ac.cn/apps/free/structural-evolution",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "23-evolution-ten-variants",
+          "label": "完整抗体候选变体似然评分",
+          "schema_hash": "490c52524f79272c35e4700c71d3f843e631cf139b55cbd950992e96a10eb98f",
+          "quote_required": false
+        },
+        {
+          "id": "23-structural-evolution-recommend",
+          "label": "结构条件下的单点突变推荐",
+          "schema_hash": "722117d99714a293e93232091ef97d7feb3c8c85c4a710ff5e02559b521cabab",
+          "quote_required": false
+        },
+        {
+          "id": "23-struct-evo-multichain",
+          "label": "复合物骨架条件下的候选变体评分",
+          "schema_hash": "28332598626b82fbdce2983774f5e369f29393a4b39902724ee31dadbe98ecc3",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-tmalign",
+      "name": "TMalign",
+      "slug": "tmalign",
+      "skill": "oneshot-tmalign",
+      "tier": "free",
+      "topic": "TM-align 双结构比对",
+      "url": "https://studio.oneshot.ac.cn/apps/free/tmalign",
+      "aliases": [
+        "TM-align"
+      ],
+      "modes": [
+        {
+          "id": "35-tmalign-pair",
+          "label": "蛋白单体结构比对",
+          "schema_hash": "e19eea868bfadaa5f59735306dd41caac34b141e0f0430e9c3e1ae54f7e7d0e3",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-unikp",
+      "name": "UniKP",
+      "slug": "unikp",
+      "skill": "oneshot-unikp",
+      "tier": "free",
+      "topic": "UniKP 动力学字段",
+      "url": "https://studio.oneshot.ac.cn/apps/free/unikp",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "11-unikp-kcat",
+          "label": "酶催化常数kcat预测",
+          "schema_hash": "9f84dd064fe29e926c7b5f5d657c63b4104ae67a36fe8a1a3c616d7baaf9fe91",
+          "quote_required": false
+        },
+        {
+          "id": "11-unikp-km",
+          "label": "酶Michaelis常数Km预测",
+          "schema_hash": "3ad4c3101b55ddb6e88deab652f5019d4afd516011af3dad307101bef02e9415",
+          "quote_required": false
+        },
+        {
+          "id": "11-unikp-kcat_km",
+          "label": "酶催化效率kcat/Km预测",
+          "schema_hash": "60579ba1786ab69f2f210b574fabdbb46285b6da174b32106ac0da0358e014c0",
+          "quote_required": false
+        },
+        {
+          "id": "11-unikp-batch-all",
+          "label": "多酶底物对三目标联合预测",
+          "schema_hash": "65cc9bc7362cd467c9b4973b818051f22193a0f6eae61f130c8bb746a1e543fc",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "free-us-align",
+      "name": "USalign",
+      "slug": "us-align",
+      "skill": "oneshot-us-align",
+      "tier": "free",
+      "topic": "US-align 单体、复合物与核酸比对",
+      "url": "https://studio.oneshot.ac.cn/apps/free/us-align",
+      "aliases": [
+        "USalign"
+      ],
+      "modes": [
+        {
+          "id": "34-usalign-pair",
+          "label": "蛋白单体结构比对",
+          "schema_hash": "e263187273630530a2da744e4f51e1017513597940d48224df8217f8317a70cc",
+          "quote_required": false
+        },
+        {
+          "id": "34-usalign-complex",
+          "label": "多链复合物结构比对",
+          "schema_hash": "faf8e51b812a21990bfdbd7f5251187f0fcdb415d8e5e314791f1f8c90f8c69c",
+          "quote_required": false
+        },
+        {
+          "id": "34-usalign-nucleic",
+          "label": "核酸三维结构比对",
+          "schema_hash": "a87747a3668a6bbb7c997f3f737a0f7ed9541baf495dcea3fe57d38cadc7895b",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "vip-genast",
+      "name": "Genast",
+      "slug": "genast",
+      "skill": "oneshot-genast",
+      "tier": "vip",
+      "topic": "Genast 剪接报告",
+      "url": "https://studio.oneshot.ac.cn/apps/vip/genast",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "genast",
+          "label": "Splice variant prediction",
+          "schema_hash": "f7ab3f1074b802425c9c3773aaf593b763856bf450e30b6a218195ac9daab08e",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "vip-mojocodon",
+      "name": "MojoCodon",
+      "slug": "mojocodon",
+      "skill": "oneshot-mojocodon",
+      "tier": "vip",
+      "topic": "MojoCodon 密码子记录",
+      "url": "https://studio.oneshot.ac.cn/apps/vip/mojocodon",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "initCDS",
+          "label": "Generate CDS",
+          "schema_hash": "8f245bd2adb373acf21af61d342e118061d4fb9b1f33eba436306ab1684a075e",
+          "quote_required": false
+        },
+        {
+          "id": "hallucination",
+          "label": "Optimize CDS",
+          "schema_hash": "35408f71f99ca5b49d63406bb6b714d04b44d5435099cc7c406e0d4cd7a4bf56",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "vip-sfptools",
+      "name": "OSDtools",
+      "slug": "osdtools",
+      "skill": "oneshot-osdtools",
+      "tier": "vip",
+      "topic": "OSDtools 结构文件工具",
+      "url": "https://studio.oneshot.ac.cn/apps/vip/osdtools",
+      "aliases": [
+        "sfptools",
+        "结构文件处理",
+        "PDB整理",
+        "模型筛选",
+        "PDB重编号"
+      ],
+      "modes": [
+        {
+          "id": "pdb2cif",
+          "label": "PDB → mmCIF",
+          "schema_hash": "9b1b9f178d1b018a5791b617dc772d49a130d8f04069f32d16636b87911f0e24",
+          "quote_required": false
+        },
+        {
+          "id": "cif2pdb",
+          "label": "mmCIF → PDB",
+          "schema_hash": "67536e3f455973a269898771786d276d1176b18146fda22a22e2ebca84f3b331",
+          "quote_required": false
+        },
+        {
+          "id": "extract_cif",
+          "label": "AF3 输出解包",
+          "schema_hash": "0076643c73e760e24de575f88b320b87a65195e7bebd53bcf22680dbe6489ab3",
+          "quote_required": false
+        },
+        {
+          "id": "filter",
+          "label": "通用过滤（HETATM / altLoc / 元素）",
+          "schema_hash": "b55670c76b49dc5e3248052a29643b1378d1789494cc73504bda862710a5660f",
+          "quote_required": false
+        },
+        {
+          "id": "tidy_pdb",
+          "label": "整理 PDB（补元素/清 altLoc）",
+          "schema_hash": "1f7751218dce4339d9e6bffa1fa7b6781cc857c82abb5424a178db229be650d5",
+          "quote_required": false
+        },
+        {
+          "id": "sort_pdb",
+          "label": "排序（按链）",
+          "schema_hash": "18210b1f088f0189d8ac547bab02dce81cd0e8da7fa2bda6155defcc7e1cf19a",
+          "quote_required": false
+        },
+        {
+          "id": "renumber",
+          "label": "残基/原子重新编号",
+          "schema_hash": "bae88abeb1bbca0b21ba33e06fa40ad9a12768498efd4e2982bcd3317d588d70",
+          "quote_required": false
+        },
+        {
+          "id": "filter_model",
+          "label": "模型选择 / 拆分（NMR 系综）",
+          "schema_hash": "038739f08cac68f9c8ce84a2aab603c67c1ac84ba3630f52d6b4d143844d42be",
+          "quote_required": false
+        },
+        {
+          "id": "extract",
+          "label": "通用提取（链 / 残基 / 原子）",
+          "schema_hash": "eedad9ae1361c74fdc424ba97b28088142cc6dabe9bd10bad3c6965b76fb250b",
+          "quote_required": false
+        },
+        {
+          "id": "merge_pdb",
+          "label": "合并多个 PDB",
+          "schema_hash": "f5d82313f48748f680a933ff0683b3c0a796aade0aa51f04fb207f06612293ee",
+          "quote_required": false
+        },
+        {
+          "id": "pdb_stats",
+          "label": "结构统计",
+          "schema_hash": "7464c5d7ecf203ee5feae12b64bb0ee510ff9368e0e2a2657e60bb60b102a7a3",
+          "quote_required": false
+        },
+        {
+          "id": "validate_pdb",
+          "label": "格式体检",
+          "schema_hash": "5bb9dfacd8c0aaf4fbdf9cc9204775b1e62f8e8b4fce64c962bc27c9d4b72d95",
+          "quote_required": false
+        },
+        {
+          "id": "fetch_pdb",
+          "label": "下载 PDB",
+          "schema_hash": "e35146bd8433f7d7a9bbecd1d605c256e63cecfe46d7319d08fca682c62b9bf8",
+          "quote_required": false
+        },
+        {
+          "id": "pdb2fasta",
+          "label": "结构 → FASTA（每链一条）",
+          "schema_hash": "136fd7316f6e17044f449c6e5104a87603ab48acfedcc2f853bccb14be6b5e69",
+          "quote_required": false
+        },
+        {
+          "id": "structure2seq",
+          "label": "结构 → 序列（按肽段）",
+          "schema_hash": "a2ce9602872fef3606d91e646f045fd3ca6cdf346c94c6ea57e20645cff3438c",
+          "quote_required": false
+        },
+        {
+          "id": "cds_translate",
+          "label": "CDS → 蛋白翻译",
+          "schema_hash": "546f706882b17d5f2cd1da0b4d1df73a9e1e29180a63bc9d317b2283bf61e4db",
+          "quote_required": false
+        },
+        {
+          "id": "reverse_complement",
+          "label": "反向互补",
+          "schema_hash": "2227f55e30a230b789f23c300e8e329428cb2f74f22ed620871174024a5ada96",
+          "quote_required": false
+        },
+        {
+          "id": "distance_matrix",
+          "label": "CA 距离矩阵 / 接触图",
+          "schema_hash": "a588da90e46c03cd5798c2aa5b4d479a3fb10d8854d6ba6d9b5aa5b9684053c4",
+          "quote_required": false
+        },
+        {
+          "id": "neighbor_search",
+          "label": "邻接搜索（半径内残基对）",
+          "schema_hash": "dd71e36dd9aa00a6283301e5ea3f5691eb46d31f227c685d333a3eec88d21857",
+          "quote_required": false
+        },
+        {
+          "id": "calc_sasa",
+          "label": "SASA 溶剂可及表面积",
+          "schema_hash": "83524c428576221612bcbaa1d60909de616f48e25471206d9cc48c2bfb625701",
+          "quote_required": false
+        },
+        {
+          "id": "calc_dssp",
+          "label": "二级结构（DSSP）",
+          "schema_hash": "5223bfaafd4daecda2e6ea08ee80127dee39cce740c1569e4480a1e0d68e8d06",
+          "quote_required": false
+        },
+        {
+          "id": "msa_align",
+          "label": "两两序列比对",
+          "schema_hash": "f5c234b1a03ba2590e240262087136cedf3c287601a81c7d0a588b0f7803d367",
+          "quote_required": false
+        },
+        {
+          "id": "phylo_tree",
+          "label": "系统发生树（NJ）",
+          "schema_hash": "667d97e13677f13fbef1dfff202fbd4cd59cdb124e303c33a04b8b07de9bef42",
+          "quote_required": false
+        },
+        {
+          "id": "dockQ",
+          "label": "DockQ（对接质量金标准）",
+          "schema_hash": "eac9e9342c96c95d5096509b7c231dbde5ad86e98ad17e65fdde163d532e6451",
+          "quote_required": false
+        },
+        {
+          "id": "pDockQ",
+          "label": "pDockQ（pLDDT 版）",
+          "schema_hash": "1b0ef6c9d629fcfd2f57d79945c48cc056e71b5cd0788f912b699ae628552f54",
+          "quote_required": false
+        },
+        {
+          "id": "pDockQ2",
+          "label": "pDockQ2（pLDDT × PAE）",
+          "schema_hash": "9394e4143ecddf2ce86dcc61827c9ef5578d0b1680aefbe79ef28b77cefab54a",
+          "quote_required": false
+        },
+        {
+          "id": "ipae",
+          "label": "ipAE（界面 PAE）",
+          "schema_hash": "cffc8fc9f8daca0dc1fd84b8d718a8decbc56a7a6a5b418dd248f52e5cc24c5f",
+          "quote_required": false
+        },
+        {
+          "id": "ipSAE_min",
+          "label": "ipSAE_min",
+          "schema_hash": "0ba83f39dd6f38df8c9858561616bfec84b3865941a4fef47e37ab7319f45f42",
+          "quote_required": false
+        },
+        {
+          "id": "LIS",
+          "label": "LIS（局部相互作用分）",
+          "schema_hash": "d5d7962262915b398415585c6657f1fa8206f83c7fbc0c568fa7d774e115b59c",
+          "quote_required": false
+        },
+        {
+          "id": "af3_make_input",
+          "label": "生成 AF3 输入 JSON",
+          "schema_hash": "4e52540dc24a7e1b22920c3d3f1d187a3d9dd99c9d83f690a764230ec657bafa",
+          "quote_required": false
+        },
+        {
+          "id": "sdf2smiles",
+          "label": "SDF → SMILES",
+          "schema_hash": "b0edc6002842d7fb0677b300c73130ea7ebc801ec89466d8aaabf97a5789a7b0",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "vip-phytonb",
+      "name": "PhytoNB",
+      "slug": "phytonb",
+      "skill": "oneshot-phytonb",
+      "tier": "vip",
+      "topic": "PhytoNB 植物纳米抗体记录",
+      "url": "https://studio.oneshot.ac.cn/apps/vip/phytonb",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "afdb",
+          "label": "AFDB target",
+          "schema_hash": "7a77aad8bac41d8cb65ef34ecf4017169f4cb3469f6203ba9490cae925ab678f",
+          "quote_required": false
+        },
+        {
+          "id": "custom",
+          "label": "Custom structure",
+          "schema_hash": "805b381b029af40e97ff51bb214561ce5d3ec511f295091b5f0b455080b0966c",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "vip-predme",
+      "name": "PredME",
+      "slug": "predme",
+      "skill": "oneshot-predme",
+      "tier": "vip",
+      "topic": "PredME 效应报告",
+      "url": "https://studio.oneshot.ac.cn/apps/vip/predme",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "predme",
+          "label": "Mutation effect prediction",
+          "schema_hash": "e44c7109ba4ac40e00be267e841b7f38a9c584010f63c8c5f73742ea6aea4dbc",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "vip-scmaize-annotation",
+      "name": "Cell Type Annotation",
+      "slug": "scmaize-annotation",
+      "skill": "oneshot-scmaize-annotation",
+      "tier": "vip",
+      "topic": "scMaize 玉米细胞类型注释",
+      "url": "https://studio.oneshot.ac.cn/apps/vip/scmaize-annotation",
+      "aliases": [
+        "细胞注释"
+      ],
+      "modes": [
+        {
+          "id": "atlas",
+          "label": "内置玉米参考",
+          "schema_hash": "4a1537c1ab34101fa7a5c794cdfb6bc190a1a9fd39d468cb4181c38c631fb38e",
+          "quote_required": false
+        },
+        {
+          "id": "custom",
+          "label": "自定义参考",
+          "schema_hash": "df4ff7ea153295a904a51cd9ea807fd2b5b3d493492b3a24648c44dd5a44e787",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "vip-scmaize-embeddings",
+      "name": "Cell Embeddings",
+      "slug": "scmaize-embeddings",
+      "skill": "oneshot-scmaize-embeddings",
+      "tier": "vip",
+      "topic": "scMaize 玉米细胞嵌入",
+      "url": "https://studio.oneshot.ac.cn/apps/vip/scmaize-embeddings",
+      "aliases": [
+        "细胞向量"
+      ],
+      "modes": [
+        {
+          "id": "standard",
+          "label": "标准表示",
+          "schema_hash": "167472228e86c9a628aa636e0cc446740cb06e5d71f6bf51c2a1ce12b5932f9f",
+          "quote_required": false
+        },
+        {
+          "id": "dualStream",
+          "label": "双流表示",
+          "schema_hash": "00b105ae13f6bcc67222ac36b4d270a2e6cfb54a05af5be850ba1845599bf30c",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "vip-scmaize-gene-similarity",
+      "name": "Gene Similarity",
+      "slug": "scmaize-gene-similarity",
+      "skill": "oneshot-scmaize-gene-similarity",
+      "tier": "vip",
+      "topic": "scMaize 玉米基因相似性",
+      "url": "https://studio.oneshot.ac.cn/apps/vip/scmaize-gene-similarity",
+      "aliases": [
+        "基因相似度"
+      ],
+      "modes": [
+        {
+          "id": "similarity",
+          "label": "相似基因",
+          "schema_hash": "4db5209012972a340ac42324b6bccf4cbcd63ece56ad3d4c4af7ed7ffe9358a3",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "vip-scmaize-imputation",
+      "name": "Expression Imputation",
+      "slug": "scmaize-imputation",
+      "skill": "oneshot-scmaize-imputation",
+      "tier": "vip",
+      "topic": "scMaize 玉米表达估计",
+      "url": "https://studio.oneshot.ac.cn/apps/vip/scmaize-imputation",
+      "aliases": [
+        "表达插补"
+      ],
+      "modes": [
+        {
+          "id": "impute",
+          "label": "表达估计",
+          "schema_hash": "a2c7cc9e34d54d5fec59eeb05f642b17765afd1d3f6ed1ad2b679b0bfea60c1c",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "vip-surf2spot",
+      "name": "Surf2Spot",
+      "slug": "surf2spot",
+      "skill": "oneshot-surf2spot",
+      "tier": "vip",
+      "topic": "Surf2Spot 分阶段任务",
+      "url": "https://studio.oneshot.ac.cn/apps/vip/surf2spot",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "ppi_full",
+          "label": "ppi_full",
+          "schema_hash": "32d6d2d17136444d3d6cdb658019f1a27030ead4f4604f69ccca01661e697e43",
+          "quote_required": false
+        },
+        {
+          "id": "ppi_preprocessing",
+          "label": "ppi_preprocessing",
+          "schema_hash": "492814f70f10079b1cb5ed8331f5e6d7c178f9cbd8585d10863860f0c036432e",
+          "quote_required": false
+        },
+        {
+          "id": "ppi_feature_engineering",
+          "label": "ppi_feature_engineering",
+          "schema_hash": "1c3c72c5fc441d4d29f6818f924b3107207ffea1cc845ccf7df5cee6b2b17c38",
+          "quote_required": false
+        },
+        {
+          "id": "ppi_model_prediction",
+          "label": "ppi_model_prediction",
+          "schema_hash": "76146595e52f1d1031a51866b9c4617fc8c1dc5650fa60c0726c7e39cb8afd81",
+          "quote_required": false
+        },
+        {
+          "id": "ppi_result_rendering",
+          "label": "ppi_result_rendering",
+          "schema_hash": "2cfd85e8b847521a0828ff10fe3c76179f588cf1af643139d66a42c2b1df5bb7",
+          "quote_required": false
+        },
+        {
+          "id": "nai_full",
+          "label": "nai_full",
+          "schema_hash": "d84cc1faee278aa5ee1ee93496c95a319bae949a60129f67e4e9ddad09be33fb",
+          "quote_required": false
+        },
+        {
+          "id": "nai_preprocessing",
+          "label": "nai_preprocessing",
+          "schema_hash": "bf3033199bebcc1a595afb4a93328190fb15f04360aa74f30f32613a2a67555e",
+          "quote_required": false
+        },
+        {
+          "id": "nai_feature_engineering",
+          "label": "nai_feature_engineering",
+          "schema_hash": "39ead94dd757573b62605e0cdebf661ffce91cba5fa015eb8e7a83119db7eef6",
+          "quote_required": false
+        },
+        {
+          "id": "nai_model_prediction",
+          "label": "nai_model_prediction",
+          "schema_hash": "b8c42eca36361cb7e24e4626e8478effac8431eada6e7bf96d8459c2fd1d84b5",
+          "quote_required": false
+        },
+        {
+          "id": "nai_result_rendering",
+          "label": "nai_result_rendering",
+          "schema_hash": "ff17af642ca7cb52818f52df39e16327eab8be4be897c7adee02bdaf886bf902",
+          "quote_required": false
+        }
+      ]
+    },
+    {
+      "tool": "paid-speedbind",
+      "name": "Speedbind",
+      "slug": "speedbind",
+      "skill": "oneshot-speedbind",
+      "tier": "pay_per_task",
+      "topic": "SpeedBind 任务与订单",
+      "url": "https://studio.oneshot.ac.cn/apps/pay-per-task/speedbind",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "fast",
+          "label": "Fast",
+          "schema_hash": "44d4a28f141eb799002beb171d2c075ac225f75b3bb7a1405d86e436c93ab6af",
+          "quote_required": true
+        },
+        {
+          "id": "strict",
+          "label": "Strict",
+          "schema_hash": "f6e1505039b040963b95f0626ff59359edee5f78f3068c71e00cad93a3ded0e1",
+          "quote_required": true
+        }
+      ]
+    },
+    {
+      "tool": "paid-ubevo",
+      "name": "UBEvo",
+      "slug": "ubevo",
+      "skill": "oneshot-ubevo",
+      "tier": "pay_per_task",
+      "topic": "UBEvo 任务与订单",
+      "url": "https://studio.oneshot.ac.cn/apps/pay-per-task/ubevo",
+      "aliases": [],
+      "modes": [
+        {
+          "id": "design",
+          "label": "Design",
+          "schema_hash": "5700f100d8859dffd55058b7a7258c0f18359a0a709ac0704cece71b52348032",
+          "quote_required": true
+        }
+      ]
+    }
+  ]
+}
