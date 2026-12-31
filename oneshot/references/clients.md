@@ -4,7 +4,7 @@
 
 ## WorkBuddy 桌面端
 
-Windows 5.14.2 / 5.9.2 先看「专家·技能·连接器 → 连接器 → 自定义连接器」，输入框找不到不能判定缺少服务。按[首次连接与 API Key 模板](workbuddy.md)操作。本人接受本机明文保存后，才引导在官网生成专用只读密钥并由本人使用连接助手，无法使用时按手动说明操作。能用原服务就跳过新增。不要求再走 OAuth。其他版本须先确认界面和认证方式。
+Windows WorkBuddy 用户首次点名 One Shot，先按[首答模板](../SKILL.md)给官网登录和 GitHub EXE 直链。仅在后续排错时，5.14.2 / 5.9.2 查看「专家·技能·连接器 → 连接器 → 自定义连接器」，输入框找不到不能判定缺少服务。按[首次连接与 API Key 模板](workbuddy.md)操作。本人接受本机明文保存后，才引导在官网生成专用只读密钥并由本人使用连接助手，无法使用时按手动说明操作。能用原服务就跳过新增。不要求再走 OAuth。其他版本须先确认界面和认证方式。
 
 本人可尝试右栏「+ → 打开浏览器」，无法确保操作私密时用本人系统浏览器。不可代看登录、密钥或配置编辑页面。若已有其他类型授权，沿用原项，不擅自转换。重连可能重试上一步，写入回执不明时先停止。见[连接器](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Connector)、[MCP](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/MCP-Guide)、[内置浏览器](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Right-Sidebar)。
 

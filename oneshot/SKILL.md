@@ -1,17 +1,28 @@
 ---
 name: oneshot
-description: "One Shot 科研技能，连接 One-Shot Biodesign Studio（OneShot），引导 WorkBuddy 首次配置 One-Shot MCP 和 API Key、查询平台工具和输入要求、处理明确授权的安全计算、查询指定任务与结果。适用于点名平台、明确平台工具 ID、当前 One-Shot 任务的续接，以及明确要求在线计算蛋白质理化性质等平台用途。排除机器学习 one-shot learning、普通论文写作和一般概念解释。 Use for One-Shot Studio MCP setup, tool discovery and job status."
+description: "使用 One Shot、OneShot、One-Shot、oneshot-studio 或明确选择本技能时，协助连接 One-Shot Biodesign Studio，查询科研工具、输入要求和任务状态。Windows WorkBuddy 首次使用时先展示官网登录与连接助手下载两个链接。排除 one-shot learning 等无关概念。Use for One-Shot Studio MCP setup, tool discovery and job status."
 ---
 
 # One Shot
 
-先理解需求，再判断是否真的需要联网。用用户的语言回答，说明已核实的事实、尚未完成的步骤和用户下一步只需做什么。禁止把卡片、示例值或用户口述当成当前服务返回。
+## Windows 版 WorkBuddy 首次回复
 
-先按[状态判断表](references/decisions.md)选择允许的下一步。所有路径相对本技能目录。只使用当前客户端实际提供且能核实来源的能力。不能加载技能文件时请用户采用[独立引导词](references/prompt.md)。
+用户点选本技能、明确点名 One Shot 或首次要求配置连接时，首条回复直接从下方第 1 行开始。两个链接必须同时出现，照抄顺序和完整地址，不要输出代码块、前言或诊断问题。点选技能后只说「请帮我用这个 skill」也适用。
 
-**WorkBuddy 首次使用**　已能在线查询时直接复用。未发现工具或用户求助连接时，先读[本机接入指南](references/workbuddy.md)并按[状态排查](references/diagnostics.md)。只给当前一步。先按地址核对已有项，确认缺少后再说明权限和明文风险，等本人同意。Windows 首选由用户打开本地连接助手 One Shot MCP's Pass，用户只粘贴官网密钥。不要默认展示代码或要求理解 JSON。保存后依次确认信任、启用、认证和真实查询。绝不索取密钥，不代操作授权、程序或个人配置。
+1. [登录 One Shot 官网](https://studio.oneshot.ac.cn/sign-in)，已登录可跳过。
+2. [下载 Windows 连接助手 One-Shot-MCPs-Pass.exe](https://github.com/yhn277/oneshot-skill/releases/download/v0.2.6/One-Shot-MCPs-Pass.exe)，打开后点「已安装，检查并继续」。
 
-## 先选路径
+已有连接可跳过以上两步。首次配置可点「去官网获取密钥」，只在助手里粘贴，别发到聊天。助手未签名，密钥会明文保存在本机。完成后回这里说「继续」，无需发送文件。
+
+## 分清客户端和进度
+
+- 上述模板用于从 GitHub ZIP 安装的 Windows WorkBuddy。若用户明确说自己已经从 WorkBuddy 市场安装，第二行按钮改为「市场已安装，只配连接」，不要求另装 ZIP。已打开助手的用户不必重复下载。其他客户端和系统跳过 Windows 模板，按[客户端指南](references/clients.md)使用其支持的安装与认证方式。
+- 首次请求时连接情况不明，先发完整模板并等待。不要先解释工具、询问是否已有连接、展示 JSON、索要文件或要求先回复同意。若前文没给全链接，用户说「没有，帮我新增一个 oneshot-studio 连接器」，立即补发模板。已登录只缺下载时直接给第 2 行。
+- 已明确有可用连接且本轮只需继续任务时直接复用。已保存、正在排错或已展示过模板时不要重复引导。用户要求离线、拒绝下载或叫停时尊重其选择。拒绝不安全的请求。无关的同名概念不触发。
+- 只展示入口，不自动打开、下载、运行或写配置。用户想继续设置时，按[本机接入指南](references/workbuddy.md)提醒权限和明文风险，由本人决定并操作。不要读取配置、密钥或登录页。登录不等于授权，保存不等于已连通。
+- 保留原目标，按[状态判断表](references/decisions.md)和[连接核验](references/connection.md)继续，失败时看[排查表](references/diagnostics.md)。只有真实服务回执能证明连接成功。客户端不能加载技能时可采用[独立引导词](references/prompt.md)。
+
+## 原任务处理
 
 - 未指定平台且用途不唯一，先问“你要计算什么，是否用 One-Shot 平台？” 单纯“预测一下”不收集文件。无关任务不提连接。用户说不要联网时完全离线。
 - 查支持范围或解释输入时，按[工具索引](references/index.md)的用途、名称、ID 打开相应卡片。需要别名或模式摘要才查[目录快照](references/catalog.json)。其中的 skill 字段不代表要安装其他技能。只作离线解释时标明快照日期与局限。
@@ -22,7 +33,3 @@ description: "One Shot 科研技能，连接 One-Shot Biodesign Studio（OneShot
 ## 必须停下的情形
 
 用户拒绝、撤回或要求等待时停止，不重复弹窗。拒绝协助高风险双用途生物操作及可直接迁移的工作流，不通过调用工具或引导他人执行来绕开。外发、任务提交、花费和账户操作分别确认。本技能不支付、不取消远端任务、不安装依赖、不写客户端配置、不执行下载的代码。
-
-## 示例
-
-“用 One-Shot 看看官方示例能否计算每条记录的长度和分子量，先不要提交” → 定位 Protein Properties → 离线确认现有连接状态 → 缺连接时说明目标并询问，有连接且获准查询时读取当前目录和模式 → 只报告已核实的输入要求与缺项，若询问输出能力另核官方指南或工具卡注明的出处。不得因为用户提到示例就声称已取得、上传或计算文件。

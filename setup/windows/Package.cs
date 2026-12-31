@@ -17,7 +17,7 @@ internal static class Package {
     }
     internal static string Export(){
         var dir=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-            "OneShot-Setup","0.2.5",Guid.NewGuid().ToString("N"));
+            "OneShot-Setup","0.2.6",Guid.NewGuid().ToString("N"));
         Store.NoLinks(dir);
         Directory.CreateDirectory(dir);
         var path=Path.Combine(dir,Bundle);
@@ -26,45 +26,35 @@ internal static class Package {
         }
         return path;
     }
-    // The original v0.2.1–v0.2.3 bundle differs only in these two documents.
-    // Accept either complete set, never a mix of releases.
-    static string PreviousDigest(string entry){
-        if(entry=="oneshot/SKILL.md")return "9B9B4A51A1CED0BB46FDE1277BF8958DFDD6B548620276CD38A5ADE635A97F03";
-        if(entry=="oneshot/references/workbuddy.md")return "75158200F4A964880C457BCECA33124657BC3AACA32D6C02C1EF0EE874EA817D";
-        return null;
-    }
+    // Historical manifests: SHA256 of sorted "relative path HEX_DIGEST\n" lines (UTF-8).
+    // One fingerprint for the entire installation rejects mixed releases.
+    static readonly HashSet<string> PreviousBundles=new HashSet<string>(StringComparer.Ordinal){
+        "5E5C3B40E26B888B9ADEA55AD64D26ADAB700E04211CFABED9E721D225C7ACE6", // 0.2.1–0.2.3
+        "79042915FD3AAA76DEDD53EDDDDF60989F83868E7A217836A8800B90B51C324C", // 0.2.4
+        "4EB0B367BD861917531ED5CDECCA22B2FFCB147C3F6CF24EE62AB2E07B7C30AC"  // 0.2.5
+    };
+    static string Hex(byte[] hash){return BitConverter.ToString(hash).Replace("-","");}
     internal static bool Installed(string cfg){
         var root=Path.Combine(cfg,"skills","oneshot");
         Store.NoLinks(root);
         if(!Directory.Exists(root))return false;
-        using(var z=new ZipArchive(new MemoryStream(Bytes()),ZipArchiveMode.Read)){
-            int previous=0;bool v024=false;
-            foreach(var e in z.Entries){
+        using(var z=new ZipArchive(new MemoryStream(Bytes()),ZipArchiveMode.Read))
+        using(var sha=System.Security.Cryptography.SHA256.Create()){
+            if(z.Entries.Count!=59)return false;
+            var manifest=new System.Text.StringBuilder();
+            bool current=true;
+            foreach(var e in z.Entries.OrderBy(entry=>entry.FullName,StringComparer.Ordinal)){
                 if(!Regex.IsMatch(e.FullName,@"\Aoneshot/(SKILL\.md|references/[a-z0-9.-]+\.(md|json))\z"))
                     throw new Stop("内置包目录异常，请重新从发布者获取。");
                 var p=Path.Combine(cfg,"skills",e.FullName);
                 Store.NoLinks(p);
-                var expected=PreviousDigest(e.FullName);
-                if(!File.Exists(p))return false;
-                long length=new FileInfo(p).Length;
-                if(length!=e.Length&&(expected==null||length>65536))return false;
-                var actual=File.ReadAllBytes(p);
-                using(var input=e.Open())using(var mem=new MemoryStream()){
-                    input.CopyTo(mem);
-                    if(mem.ToArray().SequenceEqual(actual))continue;
-                }
-                if(expected==null)return false;
-                using(var hash=System.Security.Cryptography.SHA256.Create()){
-                    var digest=BitConverter.ToString(hash.ComputeHash(actual)).Replace("-","");
-                    if(e.FullName=="oneshot/references/workbuddy.md"&&
-                       digest=="341004462FAC58A0EF930CE2C142730D7F875FC90E5734A7DFB706D52089E4E6"){
-                        v024=true;continue;
-                    }
-                    if(digest!=expected)return false;
-                }
-                previous++;
+                if(!File.Exists(p)||new FileInfo(p).Length>Math.Max(e.Length,65536L))return false;
+                string actual;
+                using(var file=File.OpenRead(p))actual=Hex(sha.ComputeHash(file));
+                manifest.Append(e.FullName).Append(' ').Append(actual).Append('\n');
+                if(current)using(var input=e.Open())current=actual==Hex(sha.ComputeHash(input));
             }
-            return z.Entries.Count==59&&(previous==0||(!v024&&previous==2));
+            return current||PreviousBundles.Contains(Hex(sha.ComputeHash(System.Text.Encoding.UTF8.GetBytes(manifest.ToString()))));
         }
     }
     internal static string DefaultDir=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile),".workbuddy");

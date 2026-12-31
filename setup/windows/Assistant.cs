@@ -8,7 +8,7 @@ using System.Reflection;
 
 [assembly: AssemblyTitle("One Shot MCP's Pass")]
 [assembly: AssemblyProduct("One Shot MCP's Pass")]
-[assembly: AssemblyVersion("0.2.5.0")]
+[assembly: AssemblyVersion("0.2.6.0")]
 namespace OneShot {
 internal sealed partial class Assistant:Form {
     readonly Color ink=Color.FromArgb(23,47,63),accent=Color.FromArgb(0,107,93);
@@ -41,7 +41,7 @@ internal sealed partial class Assistant:Form {
         Controls.Add(head);
         head.Controls.Add(new Label{Text="One Shot MCP's Pass",Font=new Font(normal.FontFamily,17,FontStyle.Bold),
             ForeColor=Color.White,Bounds=new Rectangle(29,22,480,43)});
-        head.Controls.Add(new Label{Text="Windows    0.2.5",Font=normal,ForeColor=Color.LightCyan,Bounds=new Rectangle(526,31,155,28)});
+        head.Controls.Add(new Label{Text="Windows    0.2.6",Font=normal,ForeColor=Color.LightCyan,Bounds=new Rectangle(526,31,155,28)});
         for(int i=0;i<3;i++){
             steps[i]=new Label{Bounds=new Rectangle(30+i*210,99,208,39),Font=bold,
                 Text=new[]{"  1   选择安装方式","  2   连接 One-Shot 账号","  3   检查是否连接成功"}[i],TextAlign=ContentAlignment.MiddleLeft};

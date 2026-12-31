@@ -17,6 +17,7 @@ DOCS = {'README.md', 'docs/install.md', 'docs/recovery.md', 'examples/public-dem
         'setup/windows/Build.ps1','setup/windows/Checks.cs'}
 DOCS.add('setup/windows/Guide.cs')
 GUIDE = {f'setup/guide/step{i}.png' for i in range(1, 13)}
+GUIDE.add('docs/workbuddy-first-reply.png')
 DOCS.update(GUIDE)
 REFS = {'catalog.json', 'index.md', 'connection.md', 'clients.md', 'decisions.md',
         'execute.md', 'upload.md', 'prompt.md', 'workbuddy.md', 'diagnostics.md'}
@@ -111,6 +112,21 @@ def inspect(files, project=False):
         expected |= DOCS
     check(set(files) == expected, 'unexpected or missing file; check allowlist')
     validate_examples(files, refs)
+    sign_in = 'https://studio.oneshot.ac.cn/sign-in'
+    installer = 'https://github.com/yhn277/oneshot-skill/releases/download/v0.2.6/One-Shot-MCPs-Pass.exe'
+    for path in ['oneshot/SKILL.md', refs+'workbuddy.md', refs+'decisions.md', refs+'prompt.md']:
+        text = files[path].decode('utf-8')
+        first = [line for line in text.splitlines() if sign_in in line or installer in line]
+        check(len(first) >= 2 and first[0].startswith('1. [') and '('+sign_in+')' in first[0]
+              and first[1].startswith('2. [') and '('+installer+')' in first[1]
+              and '已安装，检查并继续' in first[1], 'first reply links: '+path)
+    if project:
+        home = files['README.md'].decode('utf-8')
+        check('](docs/workbuddy-first-reply.png)' in home and installer in home, 'missing demo or download')
+        for button in ['市场已安装，只配连接', '已安装，检查并继续']:
+            check(all(button in files[path].decode('utf-8') for path in
+                      ('README.md', 'setup/README.md', 'setup/windows/Assistant.cs', 'oneshot/SKILL.md')),
+                  'missing channel button')
     entry = files['oneshot/SKILL.md'].decode().splitlines()
     check(entry[:2] == ['---', 'name: oneshot'] and entry[3] == '---', 'invalid name')
     desc = json.loads(entry[2].removeprefix('description: '))

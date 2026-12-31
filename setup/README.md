@@ -2,17 +2,17 @@
 
 # 用 One Shot MCP's Pass 在 WorkBuddy 中安装 One Shot
 
-**Windows 图文教程 · v0.2.5**　跟着下面三步操作。连接助手内也有「仍然不懂？查看图示」，可放大翻页。示例使用 Windows 11 x64、.NET Framework 4.8 和 WorkBuddy 5.14.2。
+**Windows 图文教程 · v0.2.6**　跟着下面三步操作。连接助手内也有「仍然不懂？查看图示」，可放大翻页。示例使用 Windows 11 x64、.NET Framework 4.8 和 WorkBuddy 5.14.2。
 
 **One Shot MCP's Pass** 是 Windows 连接助手。首次使用准备好 `One-Shot-MCPs-Pass.exe` 即可。它包含技能包，无需额外安装 Python，也不需要管理员权限。程序尚未签名，请先核对来源和校验值。若系统拦截，改用[手动方式](../oneshot/references/workbuddy.md)，不要关闭安全防护。
 
 ## 1　选择安装方式
 
-**已从 WorkBuddy 市场安装 One Shot**　先确认已有连接能否使用。已有连接可直接去第 3 步。缺少连接的 Windows 用户可自行下载 [One Shot MCP's Pass](https://github.com/yhn277/oneshot-skill/releases/download/v0.2.5/One-Shot-MCPs-Pass.exe)，核对[校验值](https://github.com/yhn277/oneshot-skill/releases/download/v0.2.5/SHA256SUMS.txt)。启动后核对所选位置，点 **「市场已安装，只配连接」**，直接去第 2 步。无需卸载、导入 ZIP 或手改 JSON。这一入口不验证市场技能来源和安装状态，请本人先确认已安装并启用目标技能。助手只对选中的 WorkBuddy 个人连接配置进行检查和经你确认的更改。
+**已从 WorkBuddy 市场安装 One Shot**　先确认已有连接能否使用。已有连接可直接去第 3 步。缺少连接的 Windows 用户可自行下载 [One Shot MCP's Pass](https://github.com/yhn277/oneshot-skill/releases/download/v0.2.6/One-Shot-MCPs-Pass.exe)，核对[校验值](https://github.com/yhn277/oneshot-skill/releases/download/v0.2.6/SHA256SUMS.txt)。启动后核对所选位置，点 **「市场已安装，只配连接」**，直接去第 2 步。无需卸载、导入 ZIP 或手改 JSON。这一入口不验证市场技能来源和安装状态，请本人先确认已安装并启用目标技能。助手只对选中的 WorkBuddy 个人连接配置进行检查和经你确认的更改。
 
 **从 GitHub 导入技能**　下面的安装步骤及截图适用于 ZIP 版。
 
-打开并登录 WorkBuddy，再双击助手。**只用一套 WorkBuddy** 时，核对助手选中的「日常使用」位置。已安装 One Shot（标识为 `oneshot`，含 v0.2.1 至 v0.2.4 原版）的用户可直接点「已安装，检查并继续」。
+打开并登录 WorkBuddy，再双击助手。**只用一套 WorkBuddy** 时，核对助手选中的「日常使用」位置。已安装 One Shot（标识为 `oneshot`，含 v0.2.1 至 v0.2.5 原版）的用户可直接点「已安装，检查并继续」。
 
 <details>
 <summary><strong>同时使用多个 WorkBuddy？展开核对要设置的窗口</strong></summary>
