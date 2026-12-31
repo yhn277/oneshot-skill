@@ -2,18 +2,20 @@
 
 **One Shot** 是一款科研 Skill。在 WorkBuddy 里用一句话查询 [One-Shot Biodesign Studio](https://studio.oneshot.ac.cn/app) 的工具、输入文件格式和大小限制。首次使用 Windows 版 WorkBuddy，下载连接助手 **One Shot MCP's Pass**，按提示安装技能、粘贴一次密钥，无需手写配置。
 
-**v0.2.4 预览版** · Windows 11 x64 · 保存后提醒你手动重启 WorkBuddy。已安装 v0.2.1 至 v0.2.3 技能包的用户可以继续使用，无需重新配置。
+**v0.2.5 预览版** · Windows 11 x64 · 保存后提醒你手动重启 WorkBuddy。已安装 v0.2.1 至 v0.2.4 技能包的用户可以继续使用，无需重新配置。
 
-| [**⬇ 下载 One Shot MCP's Pass**](https://github.com/yhn277/oneshot-skill/releases/download/v0.2.4/One-Shot-MCPs-Pass.exe) | [**⬇ 仅下载 One Shot Skill**](https://github.com/yhn277/oneshot-skill/releases/download/v0.2.4/oneshot-skill.zip) | [**📖 查看图文安装教程**](setup/README.md) |
+| [**⬇ 下载 One Shot MCP's Pass**](https://github.com/yhn277/oneshot-skill/releases/download/v0.2.5/One-Shot-MCPs-Pass.exe) | [**⬇ 仅下载 One Shot Skill**](https://github.com/yhn277/oneshot-skill/releases/download/v0.2.5/oneshot-skill.zip) | [**📖 查看图文安装教程**](setup/README.md) |
 | :---: | :---: | :---: |
 | **Windows 首次使用推荐** · EXE 内含技能包 | 已有连接或使用其他客户端 · ZIP | 12 张操作截图 · 从安装到第一次查询 |
 
-> **首次使用 Windows 助手只需下载 EXE**，无需另下技能包。助手尚未签名，可先核对 [SHA-256 校验值](https://github.com/yhn277/oneshot-skill/releases/download/v0.2.4/SHA256SUMS.txt)。其他系统或已有连接的用户可选技能 ZIP。[查看 v0.2.4 预览版说明](https://github.com/yhn277/oneshot-skill/releases/tag/v0.2.4)
+> **首次使用 Windows 助手只需下载 EXE**，无需另下技能包。助手尚未签名，可先核对 [SHA-256 校验值](https://github.com/yhn277/oneshot-skill/releases/download/v0.2.5/SHA256SUMS.txt)。其他系统或已有连接的用户可选技能 ZIP。[查看 v0.2.5 预览版说明](https://github.com/yhn277/oneshot-skill/releases/tag/v0.2.5)
 
 ## 第一次使用 WorkBuddy
 
-1. **安装技能**　登录 WorkBuddy，打开 `One-Shot-MCPs-Pass.exe`，选择对应的 WorkBuddy，点「复制技能包路径」。在 WorkBuddy 依次点「专家·技能·连接器 → 技能 → 添加技能 → 上传技能 → 选择 ZIP 文件」，在文件名框粘贴路径。通过安全检测后确认安装。
-2. **连接账号**　回助手点「已安装，检查并继续」。已有连接就选复用。首次接入点「去官网获取密钥」，只查询时仅勾选「查看工具与参数」。本人将密钥粘贴到助手遮罩框，核对后保存。看到重启提示，点「知道了」。保存工作并等任务结束后，完全退出并重新打开刚才配置的 WorkBuddy。
+登录 WorkBuddy，打开 `One-Shot-MCPs-Pass.exe`，核对所选位置。若已有可用连接，直接使用即可。
+
+1. **选择安装方式**　已从 WorkBuddy 市场安装 One Shot？点 **「市场已安装，只配连接」**，跳到第 2 步。无需卸载或导入 ZIP。使用 GitHub 版时，点「复制技能包路径」。在 WorkBuddy 依次点「专家·技能·连接器 → 技能 → 添加技能 → 上传技能 → 选择 ZIP 文件」，在文件名框粘贴路径。通过安全检测后确认安装，回助手点「已安装，检查并继续」。
+2. **连接账号**　已有连接就选复用。首次接入点「去官网获取密钥」，只查询时仅勾选「查看工具与参数」。本人将密钥粘贴到助手遮罩框，核对后保存。看到重启提示，点「知道了」。保存工作并等任务结束后，完全退出并重新打开刚才配置的 WorkBuddy。
 3. **确认信任**　在 WorkBuddy 打开「专家·技能·连接器 → 连接器 → 自定义连接器」。只信任本人刚添加的 One-Shot 官方服务。看到工具数量后，回到原对话发送下面的示例。
 
 **点右上角的 × 后，WorkBuddy 可能仍在后台。** 需要帮助时看[图文教程](setup/README.md)第 2 步。助手不会自动关闭软件。

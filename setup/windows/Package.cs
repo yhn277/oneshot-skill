@@ -17,7 +17,7 @@ internal static class Package {
     }
     internal static string Export(){
         var dir=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-            "OneShot-Setup","0.2.4",Guid.NewGuid().ToString("N"));
+            "OneShot-Setup","0.2.5",Guid.NewGuid().ToString("N"));
         Store.NoLinks(dir);
         Directory.CreateDirectory(dir);
         var path=Path.Combine(dir,Bundle);
@@ -38,7 +38,7 @@ internal static class Package {
         Store.NoLinks(root);
         if(!Directory.Exists(root))return false;
         using(var z=new ZipArchive(new MemoryStream(Bytes()),ZipArchiveMode.Read)){
-            int previous=0;
+            int previous=0;bool v024=false;
             foreach(var e in z.Entries){
                 if(!Regex.IsMatch(e.FullName,@"\Aoneshot/(SKILL\.md|references/[a-z0-9.-]+\.(md|json))\z"))
                     throw new Stop("内置包目录异常，请重新从发布者获取。");
@@ -55,11 +55,16 @@ internal static class Package {
                 }
                 if(expected==null)return false;
                 using(var hash=System.Security.Cryptography.SHA256.Create()){
-                    if(BitConverter.ToString(hash.ComputeHash(actual)).Replace("-","")!=expected)return false;
+                    var digest=BitConverter.ToString(hash.ComputeHash(actual)).Replace("-","");
+                    if(e.FullName=="oneshot/references/workbuddy.md"&&
+                       digest=="341004462FAC58A0EF930CE2C142730D7F875FC90E5734A7DFB706D52089E4E6"){
+                        v024=true;continue;
+                    }
+                    if(digest!=expected)return false;
                 }
                 previous++;
             }
-            return z.Entries.Count==59&&(previous==0||previous==2);
+            return z.Entries.Count==59&&(previous==0||(!v024&&previous==2));
         }
     }
     internal static string DefaultDir=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile),".workbuddy");
@@ -68,10 +73,11 @@ internal static class Package {
         if(!Path.IsPathRooted(dir)||dir.StartsWith(@"\\")||Path.GetFullPath(dir)!=dir||
           Path.GetFileName(dir)!=".workbuddy"||(!(dir.Equals(DefaultDir,StringComparison.OrdinalIgnoreCase))&&
           !dir.StartsWith(local+@"\",StringComparison.OrdinalIgnoreCase))||
-          !Directory.Exists(Path.Combine(dir,"app","session"))||!Directory.Exists(Path.Combine(dir,"skills")))
+          !Directory.Exists(Path.Combine(dir,"app","session")))
             throw new Stop("未识别到个人目录。先启动 WorkBuddy，确认账号与配置位置。项目目录和共享盘不能使用。");
         Store.NoLinks(dir);
         Store.NoLinks(Path.Combine(dir,"app","session"));
+        // Marketplace installs may have no local ZIP directory. Never use it to select an MCP path.
         Store.NoLinks(Path.Combine(dir,"skills"));
     }
     internal static List<string> Profiles(){

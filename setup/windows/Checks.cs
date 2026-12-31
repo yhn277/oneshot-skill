@@ -6,6 +6,9 @@ using System.Text;
 using System.Windows.Forms;
 namespace OneShot {
 internal sealed partial class Assistant {
+    internal static Assistant OfflineProfiles(params string[] dirs){
+        return new Assistant(dirs.ToList());
+    }
     bool testConsent;
     int noticeCount;
     bool noticeOK=true;
@@ -19,7 +22,8 @@ internal sealed partial class Assistant {
             notice.BeginInvoke(new Action(delegate{ok.PerformClick();notice.Close();}));
         };
     }
-    internal static void CheckFlow(string dir,string sample,Action<bool> check){
+    internal static void CheckFlow(string dir,string sample,Action<bool> check,bool market=false){
+        string start=market?"市场已安装，只配连接":"已安装，检查并继续";
         string f=Path.Combine(dir,"mcp.json");
         Directory.CreateDirectory(Path.Combine(dir,"app","session"));
         Package.VerifyDir(dir);
@@ -51,7 +55,13 @@ internal sealed partial class Assistant {
                 check(save.Enabled);
                 save.PerformClick();
             };
-            find("已安装，检查并继续").PerformClick();
+            if(market){
+                bool refused=false;
+                try{find("已安装，检查并继续").PerformClick();}catch(Stop){refused=true;}
+                check(refused&&!File.Exists(f)&&!form.connectionOnly);
+            }
+            find(start).PerformClick();
+            check(form.connectionOnly==market&&form.zip==null);
             paste();
             check(!File.Exists(f)&&form.secret.TextLength==0);
             check(form.noticeCount==0);
@@ -71,11 +81,11 @@ internal sealed partial class Assistant {
             check(!File.Exists(f));
             string original=new Plan(null).Compose(sample);
             Store.Change(f,null,original);
-            find("已安装，检查并继续").PerformClick();
+            find(start).PerformClick();
             find("复用原连接，去验证").PerformClick();
             check(form.installed==null&&Store.Load(f)==original);
             find("重新检查").PerformClick();
-            find("已安装，检查并继续").PerformClick();
+            find(start).PerformClick();
             find("重新填写密钥").PerformClick();
             check(form.noticeCount==1);
             form.secret.Text=sample;
@@ -83,7 +93,7 @@ internal sealed partial class Assistant {
             find("确认更新密钥").PerformClick();
             check(form.noticeCount==1&&form.installed==null&&Store.Load(f)==original);
             find("重新检查").PerformClick();
-            find("已安装，检查并继续").PerformClick();
+            find(start).PerformClick();
             find("重新填写密钥").PerformClick();
             form.secret.Text=sample+"z";
             form.body.Controls.OfType<CheckBox>().Single().Checked=true;
@@ -92,6 +102,7 @@ internal sealed partial class Assistant {
             find("撤销这次保存").PerformClick();
             check(Store.Load(f)==original);
             check(form.noticeCount==2&&form.noticeOK);
+            check(!form.connectionOnly&&form.zip==null);
             form.Close();
         }
     }
@@ -155,6 +166,20 @@ internal static class Checks {
             Assistant.CheckFlow(dir,sample,Assert);
             File.AppendAllText(Path.Combine(dir,"skills","oneshot","SKILL.md"),"changed");
             Assert(!Package.Installed(dir));
+            var marketDir=Path.Combine(root,"market",".workbuddy");
+            Assistant.CheckFlow(marketDir,sample,Assert,true);
+            Assert(!Directory.Exists(Path.Combine(marketDir,"skills")));
+            var marker=Path.Combine(dir,"skills","oneshot","SKILL.md");
+            string before=File.ReadAllText(marker);
+            Store.Change(path,v,null);
+            Assistant.CheckFlow(dir,sample,Assert,true);
+            Assert(File.ReadAllText(marker)==before&&!Package.Installed(dir));
+            using(var form=Assistant.OfflineProfiles(dir,marketDir)){
+                form.Opacity=0;form.ShowInTaskbar=false;form.Show();
+                Reject(delegate{form.Controls.OfType<Panel>().SelectMany(panel=>panel.Controls.OfType<Button>())
+                    .Single(b=>b.Text=="市场已安装，只配连接").PerformClick();});
+                form.Close();
+            }
             Console.WriteLine("PASS offline assertions "+count);
             return 0;
         }catch{Console.WriteLine("FAIL after assertion "+count);return 1;}

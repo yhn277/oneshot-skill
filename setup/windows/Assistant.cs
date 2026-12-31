@@ -8,7 +8,7 @@ using System.Reflection;
 
 [assembly: AssemblyTitle("One Shot MCP's Pass")]
 [assembly: AssemblyProduct("One Shot MCP's Pass")]
-[assembly: AssemblyVersion("0.2.4.0")]
+[assembly: AssemblyVersion("0.2.5.0")]
 namespace OneShot {
 internal sealed partial class Assistant:Form {
     readonly Color ink=Color.FromArgb(23,47,63),accent=Color.FromArgb(0,107,93);
@@ -19,6 +19,7 @@ internal sealed partial class Assistant:Form {
     readonly List<string> dirs;
     string target,path,zip,previous,installed;
     Plan plan;
+    bool connectionOnly;
     TextBox secret;
     int current;
     internal const string KeysUrl="https://studio.oneshot.ac.cn/settings/api?tab=keys";
@@ -40,10 +41,10 @@ internal sealed partial class Assistant:Form {
         Controls.Add(head);
         head.Controls.Add(new Label{Text="One Shot MCP's Pass",Font=new Font(normal.FontFamily,17,FontStyle.Bold),
             ForeColor=Color.White,Bounds=new Rectangle(29,22,480,43)});
-        head.Controls.Add(new Label{Text="Windows    0.2.4",Font=normal,ForeColor=Color.LightCyan,Bounds=new Rectangle(526,31,155,28)});
+        head.Controls.Add(new Label{Text="Windows    0.2.5",Font=normal,ForeColor=Color.LightCyan,Bounds=new Rectangle(526,31,155,28)});
         for(int i=0;i<3;i++){
             steps[i]=new Label{Bounds=new Rectangle(30+i*210,99,208,39),Font=bold,
-                Text=new[]{"  1   安装技能","  2   连接 One-Shot 账号","  3   检查是否连接成功"}[i],TextAlign=ContentAlignment.MiddleLeft};
+                Text=new[]{"  1   选择安装方式","  2   连接 One-Shot 账号","  3   检查是否连接成功"}[i],TextAlign=ContentAlignment.MiddleLeft};
             Controls.Add(steps[i]);
         }
         body.Bounds=new Rectangle(30,148,630,440);Controls.Add(body);
@@ -102,7 +103,7 @@ internal sealed partial class Assistant:Form {
 #endif
     }
     void StartPage(){
-        Page(0);plan=null;
+        Page(0);plan=null;connectionOnly=false;
         Note("选中你正在使用的 WorkBuddy",7,27,true);
         Note("有多个窗口时，对照「自定义连接器 → 添加 MCP」顶部的文件路径。看完点取消。",39,48);
         var box=new ComboBox{Bounds=new Rectangle(0,84,626,32),DropDownStyle=ComboBoxStyle.DropDownList,
@@ -117,24 +118,32 @@ internal sealed partial class Assistant:Form {
         };
         if(dirs.Count==1)box.SelectedIndex=0;
         else if(dirs.Contains(target))box.SelectedIndex=dirs.IndexOf(target);
-        else selected.Text=dirs.Count==0?"请先登录 WorkBuddy，按下方说明导入技能，再重新打开助手。":"请从上方列表选择。助手不会自动改动任一窗口。";
-        Note("第一次使用？把随附的技能包交给 WorkBuddy",173,29,true);
-        Note("点「复制技能包路径」。在 WorkBuddy 中依次点「专家·技能·连接器 → 技能 → 添加技能 → 上传技能 → 选择 ZIP 文件」，在「文件名」按 Ctrl+V，点「打开」。等待安全检测并确认安装。",206,78);
-        Btn("显示技能包",0,290,150,ShowPackage);
-        Btn("复制技能包路径",160,290,202,delegate{
+        else selected.Text=dirs.Count==0?"请先打开并登录 WorkBuddy，再重新打开助手。":"请从上方列表选择。助手不会自动改动任一窗口。";
+        Note("已从 WorkBuddy 市场安装 One Shot？",173,28,true).Width=369;
+        Note("保留市场版，只设置连接，无需导入 ZIP。",204,40).Width=369;
+        Btn("市场已安装，只配连接",374,178,253,delegate{
+            if(box.SelectedIndex<0)throw new Stop("请先选中要设置的 WorkBuddy。");
+            connectionOnly=true;
+            Review();
+        },true);
+        Note("使用 GitHub 技能包",247,27,true);
+        Note("点「复制技能包路径」。在 WorkBuddy 中点「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择 ZIP，粘贴路径并安装。装好后点下方检查按钮。",275,58);
+        Btn("显示技能包",0,335,150,ShowPackage);
+        Btn("复制技能包路径",160,335,202,delegate{
             if(zip==null||!File.Exists(zip))zip=Package.Export();
             try{Clipboard.SetText(zip);}
             catch{throw new Stop("无法复制路径。请点「显示技能包」定位文件。");}
-            status.Text="技能包路径已复制。点 WorkBuddy 的「选择 ZIP 文件」，在「文件名」框按 Ctrl+V，再点「打开」。完成安全检测和安装后回到此处。";
+            status.Text="路径已复制。在「选择 ZIP 文件」中按 Ctrl+V，点「打开」。安装后回到此处。";
         });
-        Btn("已安装，检查并继续",383,290,244,delegate{
+        Btn("已安装，检查并继续",383,335,244,delegate{
+            connectionOnly=false;
             if(box.SelectedIndex<0)throw new Stop("请先选中要设置的 WorkBuddy。");
             Package.VerifyDir(target);
             if(!Package.Installed(target))
-                throw new Stop("选中位置还没有完整的 One-Shot 技能包。请确认目录，完成上传并等待几秒。若已有旧版，先核对归属并保留旧包，在「已安装」卸载自己的旧技能，再上传新版。保留连接。");
+                throw new Stop("未找到完整的 GitHub 版技能。市场用户请直接点「市场已安装，只配连接」，无需卸载。使用 ZIP 的用户请核对目录和安装状态。");
             Review();
         },true);
-        status=Note("检查仅在本机进行，不显示或上传原有密钥。「复制技能包路径」会替换剪贴板内容，请先安装，再去获取密钥。",350,88);
+        status=Note("助手仅在本机检查设置。复制技能包路径会替换剪贴板内容，请先安装，再获取密钥。",383,56);
     }
     void ShowPackage(){
         if(zip==null||!File.Exists(zip))zip=Package.Export();
@@ -160,7 +169,7 @@ internal sealed partial class Assistant:Form {
     }
     void EnterKey(){
         Page(1);
-        Note(plan.Exists?"只更新已选 One-Shot 的密钥":"粘贴一次密钥即可",2,29,true);
+        Note(plan.Exists?"只更新已选 One-Shot 的密钥":connectionOnly?"只配置连接，粘贴一次密钥即可":"粘贴一次密钥即可",2,29,true);
         Note(path,34,52);
         Btn("去官网获取密钥",0,92,185,delegate{
             Process.Start(new ProcessStartInfo(KeysUrl){UseShellExecute=true});
@@ -185,11 +194,11 @@ internal sealed partial class Assistant:Form {
         string next=plan.Compose(secret.Text);
         secret.Clear();secret.ClearUndo();
         if(next==plan.Original){Finish();return;}
-        if(!Confirm((plan.Exists?"更新原有 One-Shot 的密钥":"新增一个 One-Shot 连接")+
+        if(!Confirm((connectionOnly?"仅配置 One-Shot 官方连接，保留已安装技能。\r\n":"")+(plan.Exists?"更新原有 One-Shot 的密钥":"新增一个 One-Shot 连接")+
             "，保留其他 "+plan.Other+" 个服务。\r\n\r\n"+path+
             "\r\n\r\n请先关闭配置编辑器。保存后 WorkBuddy 可能立即连接官方服务。继续吗？"))return;
         Package.VerifyDir(target);
-        if(!Package.Installed(target))throw new Stop("安装状态已变化，请返回重新检查。");
+        if(!connectionOnly&&!Package.Installed(target))throw new Stop("安装状态已变化，请返回重新检查。");
         Store.Change(path,plan.Original,next);
         previous=plan.Original;installed=next;
         Finish();
